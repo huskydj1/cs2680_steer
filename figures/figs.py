@@ -210,7 +210,7 @@ def overall():
     # (name, sub, color, taps, cost, window (m, lo, hi), after hand-back (m, lo, hi)); runs/poster + poster_s1, --drop=1
     arms = [("Steer", "small model + our harness", STEER, "6.5 + 3.4", "$0.04", (.637, .439, .822), (.558, .347, .758)),
             ("Claude Opus 5.5", "large model, can only remove", OPUS, "11.6 + 5.9", "$0.51", (.292, .150, .454), (.381, .140, .660)),
-            ("Like and dislike", "YouTube Music's buttons, no AI", YTM, "29.9 + 0", "–", (.239, .101, .407), (.355, .150, .572)),
+            ("Like and dislike", "YouTube Music's buttons, no AI", YTM, "29.9 + 0", "–", (.239, .101, .407), (.354, .150, .572)),
             ("Default radio", "no feedback at all", RADIO, "–", "–", (.135, .018, .285), (.239, .071, .447))]
     fig = plt.figure(figsize=(W, 2.5))
     ax = fig.add_axes([0.30, 0.14, 0.45, 0.69])
