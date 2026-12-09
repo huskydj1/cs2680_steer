@@ -1,0 +1,1 @@
+Heard artists: Hikaru Utada, Mika Nakashima. Checked all 20 session artists for repeats: all distinct. Searched Hinako cover of Sakura Nagashi: no page found for the cover; original is Utada's, but performer credited is Hinako (cover), judged as new artist. Other artists known.

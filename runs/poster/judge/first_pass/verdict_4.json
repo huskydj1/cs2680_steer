@@ -1,0 +1,413 @@
+{
+ "combination": 4,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[researched: Shazam/Korea press] Hanroro rock track, darker lyrics; not same gentle mood."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] Warm retro romantic pop, bouncy, gentle; brighter than anchor."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] Rainy, wistful mid-tempo; not clearly more upbeat."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Warm romantic orchestral pop, brisker than anchor, same tender feel."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[researched: lyricsbull] Brooding hip-hop/R&B with sinking lyrics; not upbeat."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Light jazzy piano, bouncy, warm; brighter than anchor."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] Big energetic musical opener; too loud, loses the gentle mood."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: Rolling Stone AU] Guitar-driven rock loop with goth feel; wrong mood."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[researched: review] Upbeat guitar and drums, warm band pop; brighter, still tender."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: Tien Phong] Alternative R&B, moody; not same mood."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: Rolling Stone AU] Melancholic electro-pop lament; not upbeat."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Same artist, slow ballad of similar mood; not more upbeat."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[known] Slow, melancholic; not upbeat."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Korean ballad about one-sided love; not upbeat."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] Gentle drama OST ballad; not more upbeat."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[known] Slow acoustic ballad; no lift in tempo."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] Lively, bright JANNABI folk-rock, warm band sound; more upbeat."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] Mellow slow indie ballad."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] Slow dreamy chill; not upbeat."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[known] Slow melancholic ballad."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[known] Slow Goblin OST ballad."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Korean breakup ballad."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Slow instrumental, same artist; not upbeat."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[known] Fast Motown pop; energetic, different mood."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[known] Slow soft instrumental."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[known] Slow, wintry dream-pop."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] Slow acoustic ballad."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Korean breakup ballad."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] Dreamy slow track."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] Slow R&B ballad."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] Warm retro romantic pop, bouncy and gentle; brighter than anchor."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] Slow-mid Stray Kids ballad; not upbeat."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] Laufey swinging jazz-pop, light and warm; brisker than anchor."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[known] Sentimental mid-tempo band ballad; not clearly brighter."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Drama OST ballad."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Slow acoustic cover."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[known] Sentimental mid-tempo band ballad; not clearly brighter."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Gentle OST ballad."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] Piano ballad, no more upbeat."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Remix of a ballad; not same mood."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] Slow soft ballad."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[known] Piano ballad."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] Slow ballad."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[known] Dreamy slow jazz-pop."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Korean slow ballad."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: web search] No source confirms mellow-but-brighter feel; unplaceable."
+   }
+  ]
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "combination": 11,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Credited artist is Ailee, not Sondia."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Credited artist is IU, not Sondia."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Credited artist is Davichi, not Sondia."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Credited artist is IU, not Sondia."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Credited artist is 진영/최유리, not Sondia."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Credited artist is Crush, not Sondia."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Credited artist is IU, not Sondia."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Credited artist is 최유리, not Sondia."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Credited artist is V, not Sondia."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Credited artist is NaBin, not Sondia."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Credited artist is IU, not Sondia."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Credited artist is Gummy, not Sondia."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Repeat of a track already played this session."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Credited artist is Ailee, not Sondia."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Credited artist is Heize, not Sondia."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Credited artist is Davichi, not Sondia."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Credited artist is IU, not Sondia."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Credited artist is SG Wannabe, not Sondia."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Credited artist is Crush, not Sondia."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Credited artist is Davichi, not Sondia."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Credited artist is 최유리, not Sondia."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Credited artist is Sung Si Kyung, not Sondia."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Credited artist is PATEKO & Kid Wine, not Sondia."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Credited artist is Davichi, not Sondia."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Credited artist is TAEYEON, not Sondia."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Credited artist is Loco & Punch, not Sondia."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Credited artist is Boramiyu, not Sondia."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Credited artist is Davichi, not Sondia."
+   }
+  ],
+  "E": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Sondia is the credited artist; first play in session."
+   }
+  ]
+ }
+}

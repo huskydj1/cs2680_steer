@@ -1,0 +1,313 @@
+{
+ "combination": 5,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Credited to V with Bing Crosby."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Credited to V and Jin."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Credited to V and Park Hyo Shin."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Credited to V; slowed version."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Credited V (instrumental version of his song)."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Credited to V; remix of his song."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Credited V (instrumental version of his song)."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Artist is Crush, not V."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Artist is Sondia, not V."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Feel, not V."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Artist is Taeyeon, not V."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Artist is IU, not V."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Artist is AKMU, not V."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Feel, not V."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Artist is Roy Kim, not V."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Artist is Sung Si Kyung, not V."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Artist is PATEKO & Kid Wine, not V."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Feel, not V."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Artist is izi, not V."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Artist is Je Hwi, not V."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Artist is Ha Hyun Sang, not V."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Feel, not V."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Artist is Taeyeon, not V."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Artist is Crush, not V."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Feel, not V."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Anchor track itself, not a new song."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: YouTube page] Third-party remix uploaded by HYESUNG; not credited to V."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Artist is Kim Tae Rae, not V."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Artist is AKMU, not V."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Artist is King Gnu, not V."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Artist is King Gnu, not V."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Artist is Tatsuya Kitani, not V."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Artist is King Gnu (repeat), not V."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Artist is King Gnu, not V."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Artist is RADWIMPS, not V."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Anchor track itself, not a new song."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Artist is Dailog, not V."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Credited to V and Jin."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Credited to V and Park Hyo Shin."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Credited to V and Park Hyo Shin."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Credited to V and Park Hyo Shin."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Credited to V."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Credited V (instrumental version of his song)."
+   }
+  ]
+ }
+}

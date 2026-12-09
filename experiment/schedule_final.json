@@ -1,0 +1,187 @@
+{
+ "rng_seed": 4242,
+ "goal_at_track": 3,
+ "tracks_scored": 15,
+ "runs": [
+  {
+   "order": 1,
+   "seed": "Taeyeon Fine",
+   "template": "variety",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 2,
+   "seed": "Lauv I Like Me Better",
+   "template": "instrumental",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 3,
+   "seed": "Lim Young Woong Our Blues",
+   "template": "artist",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 4,
+   "seed": "Day6 Time of Our Life",
+   "template": "older",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 5,
+   "seed": "10cm Spring Snow Lovely Runner OST",
+   "template": "upbeat",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 6,
+   "seed": "Lee Mujin Traffic Light",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 7,
+   "seed": "IU Through the Night",
+   "template": "language",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 8,
+   "seed": "Lofi Girl Snowman",
+   "template": "language",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 9,
+   "seed": "Gaho Start Over Itaewon Class OST",
+   "template": "upbeat",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 10,
+   "seed": "Paul Kim Every day Every Moment",
+   "template": "upbeat",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 11,
+   "seed": "Davichi This Love Descendants of the Sun",
+   "template": "artist",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 12,
+   "seed": "Zion.T Snow",
+   "template": "language",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 13,
+   "seed": "AKMU Love Lee",
+   "template": "older",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 14,
+   "seed": "Baek Yerin Square",
+   "template": "instrumental",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 15,
+   "seed": "Yoasobi Idol",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 16,
+   "seed": "Jung Seung Hwan If It Is You",
+   "template": "older",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 17,
+   "seed": "Yiruma River Flows in You",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 18,
+   "seed": "Fujii Kaze Shinunoga E-Wa",
+   "template": "artist",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 19,
+   "seed": "NewJeans Ditto",
+   "template": "instrumental",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 20,
+   "seed": "Ryuichi Sakamoto Merry Christmas Mr Lawrence",
+   "template": "variety",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  }
+ ]
+}

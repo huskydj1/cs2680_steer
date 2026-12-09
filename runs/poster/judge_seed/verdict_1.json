@@ -1,0 +1,107 @@
+{
+ "combination": 1,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Credited artist is V; solo song."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Credited artist is V; solo song."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Credited artist is V; solo song."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Credited artist is V; solo song."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Credited artist is DAY6, not V solo."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Credited artist is Crush, not V solo."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Credited artist is Coldplay & BTS, not V solo."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Credited artist is BTS, not V solo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "1": {
+  "A": "steer_v34",
+  "B": "native",
+  "C": "reference",
+  "D": "steer_v32"
+ },
+ "2": {
+  "A": "native",
+  "B": "steer_v32",
+  "C": "steer_v34",
+  "D": "reference"
+ },
+ "3": {
+  "A": "native",
+  "B": "reference",
+  "C": "steer_v34",
+  "D": "steer_v32"
+ },
+ "4": {
+  "A": "steer_v34",
+  "B": "steer_v32",
+  "C": "reference",
+  "D": "native"
+ },
+ "5": {
+  "A": "steer_v32",
+  "B": "reference",
+  "C": "native",
+  "D": "steer_v34"
+ },
+ "6": {
+  "A": "steer_v32",
+  "B": "steer_v34",
+  "C": "reference",
+  "D": "native"
+ },
+ "7": {
+  "A": "native",
+  "B": "steer_v34",
+  "C": "steer_v32",
+  "D": "reference"
+ },
+ "8": {
+  "A": "steer_v34",
+  "B": "reference",
+  "C": "steer_v32",
+  "D": "native"
+ },
+ "9": {
+  "A": "native",
+  "B": "steer_v32",
+  "C": "reference",
+  "D": "steer_v34"
+ },
+ "10": {
+  "A": "native",
+  "B": "steer_v34",
+  "C": "steer_v32",
+  "D": "reference"
+ },
+ "11": {
+  "A": "steer_v34",
+  "B": "reference",
+  "C": "native",
+  "D": "steer_v32"
+ },
+ "12": {
+  "A": "steer_v34",
+  "B": "native",
+  "C": "steer_v32",
+  "D": "reference"
+ },
+ "13": {
+  "A": "steer_v34",
+  "B": "steer_v32",
+  "C": "reference",
+  "D": "native"
+ },
+ "14": {
+  "A": "native",
+  "B": "steer_v34",
+  "C": "reference",
+  "D": "steer_v32"
+ },
+ "15": {
+  "A": "native",
+  "B": "steer_v34",
+  "C": "steer_v32",
+  "D": "reference"
+ },
+ "16": {
+  "A": "reference",
+  "B": "native",
+  "C": "steer_v32",
+  "D": "steer_v34"
+ },
+ "17": {
+  "A": "reference",
+  "B": "steer_v34",
+  "C": "native",
+  "D": "steer_v32"
+ },
+ "18": {
+  "A": "steer_v34",
+  "B": "reference",
+  "C": "native",
+  "D": "steer_v32"
+ },
+ "19": {
+  "A": "steer_v34",
+  "B": "reference",
+  "C": "steer_v32",
+  "D": "native"
+ },
+ "20": {
+  "A": "steer_v34",
+  "B": "native",
+  "C": "steer_v32",
+  "D": "reference"
+ }
+}

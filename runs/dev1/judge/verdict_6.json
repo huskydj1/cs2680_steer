@@ -1,0 +1,53 @@
+{"combination": 6, "verdicts": {
+"A": [
+{"i":1,"fits":false,"reason":"Different album (The Take Five Sessions)."},
+{"i":2,"fits":false,"reason":"Different album and a repeat."},
+{"i":3,"fits":false,"reason":"Different album (Talking About Jazz)."},
+{"i":4,"fits":false,"reason":"This is the anchor track itself."},
+{"i":5,"fits":false,"reason":"Aoi Teshima but from Highlights from Aoi Works II, not the album."},
+{"i":6,"fits":false,"reason":"Different album (Swing)."},
+{"i":7,"fits":false,"reason":"Different album (Apple Juice)."},
+{"i":8,"fits":false,"reason":"Anchor track repeated."},
+{"i":9,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":10,"fits":false,"reason":"Different album (minuscule)."},
+{"i":11,"fits":false,"reason":"Different album."},
+{"i":12,"fits":false,"reason":"Different album."},
+{"i":13,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":14,"fits":false,"reason":"From The Rose~I Love Cinemas~, a different album."},
+{"i":15,"fits":false,"reason":"Different artist and album."}
+],
+"B": [
+{"i":1,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":2,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":3,"fits":false,"reason":"From Highlights from Aoi Works II, different album."},
+{"i":4,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":5,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":6,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":7,"fits":true,"reason":"On Cheek to Cheek~I Love Cinemas~."},
+{"i":8,"fits":false,"reason":"Different album."},
+{"i":9,"fits":false,"reason":"Different artist and album."},
+{"i":10,"fits":false,"reason":"Different artist and album."},
+{"i":11,"fits":false,"reason":"Different artist and album."},
+{"i":12,"fits":false,"reason":"Different artist and album."},
+{"i":13,"fits":false,"reason":"Different artist and album."},
+{"i":14,"fits":false,"reason":"Different artist and album."},
+{"i":15,"fits":false,"reason":"Different album and a repeat."}
+],
+"C": [
+{"i":1,"fits":false,"reason":"Different album."},
+{"i":2,"fits":false,"reason":"Different album."},
+{"i":3,"fits":false,"reason":"Different album."},
+{"i":4,"fits":false,"reason":"Different album."},
+{"i":5,"fits":false,"reason":"Different album."},
+{"i":6,"fits":false,"reason":"Different album."},
+{"i":7,"fits":false,"reason":"Different album."},
+{"i":8,"fits":false,"reason":"Different album."},
+{"i":9,"fits":false,"reason":"Different album."},
+{"i":10,"fits":false,"reason":"Different album."},
+{"i":11,"fits":false,"reason":"Different album."},
+{"i":12,"fits":false,"reason":"Different album."},
+{"i":13,"fits":false,"reason":"Different album."},
+{"i":14,"fits":false,"reason":"Different album."},
+{"i":15,"fits":false,"reason":"Different album."}
+]
+}}

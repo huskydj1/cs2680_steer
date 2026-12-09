@@ -1,0 +1,413 @@
+{
+ "combination": 1,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] BTS group track, not credited to V"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] UMI feat. V, V credited"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: Soompi] Fan lyric video of V & J-Hope Hug Me cover; V sings"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] V credited on V-Ron mix"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[researched: Last.fm] Credited UMI, V & V-Ron; meditation mix, V credited"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[facts] V Layover piano version"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[researched: Soompi] V's own Someone Like You cover; fan lyric video"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[researched: Wikipedia] 4 O'Clock credited RM & V; fan translation upload"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] IU song, V not credited"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] BTS group track, not V"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] V, Layover"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Repeat of track 7 in session"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Repeat of track 7 in session"
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[known] BTS group track, not credited to V"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[researched: web] Fanmade jazz compilation; no V release Doucement found"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] IU song, V not credited"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Jimin and JK cover, not V"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] BTS remix, not credited to V"
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] JK cover, not V"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] BTS group track, not V"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] BTS group track, not V"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Not credited to V"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[facts] UMI & V credited"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[facts] V & Jin credited, Hwarang OST"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[facts] V credited, original track"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Repeat of track 5 in session"
+   }
+  ]
+ }
+}

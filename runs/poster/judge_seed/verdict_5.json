@@ -1,0 +1,87 @@
+{
+ "combination": 5,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Instrumental, but of Ailee's First Snow, not Promise by Choi Yoo-ri."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Different song and artist, not an instrumental of Promise."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Vocal Ailee song, not Promise instrumental."
+   }
+  ]
+ }
+}

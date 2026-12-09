@@ -1,0 +1,1 @@
+No web research needed: packet album facts settle every track. Anchor album is the single 삐그덕 (seesaw); no listed track has that album except the anchor itself (repeated in session E positions 4, 8, 12), which does not count. All tracks judged not fitting.

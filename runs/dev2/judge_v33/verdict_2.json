@@ -1,0 +1,313 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: AllMusic] Betty Johnson vocal standard, vintage soft jazz; English"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft bedroom indie-pop, similar mellow vibe"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] English lyrics; Laufey, same retro soft jazz-pop as earlier track"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] English lyrics; light bossa-jazz, gentle retro feel"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Spanish lyrics (Mu\u00f1equita linda); not English"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English lyrics; mellow vintage jazz vocal"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft gentle pop ballad"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] English lyrics; Julie London soft vintage vocal"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: web search] language and vocals unconfirmed; La Vie en rose usually French"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] English lyrics; light retro jazz cover"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft bossa-tinged pop"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] English lyrics; Samara Joy retro jazz vocal"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] English lyrics; gentle acoustic indie"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft dreamy indie folk"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: web search] O Pato is Portuguese bossa nova"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] She & Him, same album as anchor, English vocals, same sound"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Djo DECIDE retro psych synth-pop; English, mellow"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Djo DECIDE retro psych-pop; English, mellow"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Djo DECIDE dreamy retro pop; English"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Djo DECIDE retro pop; English, laid back"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[researched: Wikipedia] Djo upbeat synth-funk; energy differs from anchor"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[researched: Apple Music] dreamy bedroom pop with Clairo; English"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[researched: Complex] Steve Lacy funk-pop; vibe differs from soft retro"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: Complex] Steve Lacy 2026 funk-pop; not close to anchor"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] Malcolm Todd lo-fi bedroom pop, English, mellow"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[researched: Alt Press] Ekkstacy grungy dark punk; vibe differs"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] sombr dark brooding pop-rock; not light retro vibe"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] JVKE piano pop; vibe differs"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[known] Dominic Fike rhythmic indie pop; vibe differs"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] Cavetown soft acoustic bedroom folk, English"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] She & Him, same album, English vocals"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] She & Him, English vocals, same sound"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] She & Him, English vocals, same sound"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] She & Him English lyrics, same sound"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] She & Him English lyrics, same sound"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] same song as the anchor, different upload"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] repeat of track 2 in this session"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] M. Ward soft folk, English, related to She & Him"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] M. Ward folk-pop, English, warm"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Iron & Wine English lyrics; soft acoustic folk"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Iron & Wine English lyrics; quiet acoustic folk"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Iron & Wine English lyrics; gentle acoustic folk"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Iron & Wine English lyrics; quiet folk"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Iron & Wine/Calexico English lyrics; mellow folk"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Iron & Wine English lyrics; soft folk"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: AllMusic] Betty Johnson vocal standard, vintage soft jazz; English"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] English lyrics; mellow bedroom indie-pop"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft gentle pop ballad"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] English lyrics; mellow vintage jazz vocal"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: web search] language and vocals unconfirmed; usually French"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft bossa-tinged pop"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] English lyrics; light bossa-jazz"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] English lyrics; Samara Joy retro jazz"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] English lyrics; gentle acoustic indie"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft dreamy indie folk"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English lyrics; light retro jazz cover"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft indie-pop"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] English lyrics; mellow jazz-pop"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] English lyrics; soft indie folk-pop"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] English lyrics; light jazzy standard"
+   }
+  ]
+ }
+}

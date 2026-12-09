@@ -1,0 +1,9 @@
+# Steer and the experiment (Python 3.11.8)
+openai==3.65.0
+httpx==0.29.0
+websockets==17.4
+ytmusicapi==1.12.4
+ddgs==9.16.1
+youtube-comment-downloader==0.1.84
+# figures only
+matplotlib==3.8.4

@@ -1,0 +1,142 @@
+{
+ "1": {
+  "A": "steer_v33",
+  "B": "reference",
+  "C": "frontier",
+  "D": "native",
+  "E": "steer_v32"
+ },
+ "2": {
+  "A": "steer_v32",
+  "B": "frontier",
+  "C": "native",
+  "D": "steer_v33",
+  "E": "reference"
+ },
+ "3": {
+  "A": "frontier",
+  "B": "steer_v32",
+  "C": "reference",
+  "D": "native",
+  "E": "steer_v33"
+ },
+ "4": {
+  "A": "native",
+  "B": "steer_v32",
+  "C": "reference",
+  "D": "steer_v33",
+  "E": "frontier"
+ },
+ "5": {
+  "A": "native",
+  "B": "steer_v32",
+  "C": "steer_v33",
+  "D": "frontier",
+  "E": "reference"
+ },
+ "6": {
+  "A": "frontier",
+  "B": "steer_v33",
+  "C": "steer_v32",
+  "D": "reference",
+  "E": "native"
+ },
+ "7": {
+  "A": "frontier",
+  "B": "steer_v32",
+  "C": "steer_v33",
+  "D": "native",
+  "E": "reference"
+ },
+ "8": {
+  "A": "native",
+  "B": "steer_v33",
+  "C": "reference",
+  "D": "frontier",
+  "E": "steer_v32"
+ },
+ "9": {
+  "A": "native",
+  "B": "reference",
+  "C": "frontier",
+  "D": "steer_v32",
+  "E": "steer_v33"
+ },
+ "10": {
+  "A": "steer_v32",
+  "B": "steer_v33",
+  "C": "frontier",
+  "D": "native",
+  "E": "reference"
+ },
+ "11": {
+  "A": "native",
+  "B": "frontier",
+  "C": "steer_v32",
+  "D": "reference",
+  "E": "steer_v33"
+ },
+ "12": {
+  "A": "reference",
+  "B": "steer_v32",
+  "C": "frontier",
+  "D": "native",
+  "E": "steer_v33"
+ },
+ "13": {
+  "A": "reference",
+  "B": "native",
+  "C": "steer_v33",
+  "D": "frontier",
+  "E": "steer_v32"
+ },
+ "14": {
+  "A": "native",
+  "B": "frontier",
+  "C": "reference",
+  "D": "steer_v33",
+  "E": "steer_v32"
+ },
+ "15": {
+  "A": "frontier",
+  "B": "steer_v33",
+  "C": "steer_v32",
+  "D": "reference",
+  "E": "native"
+ },
+ "16": {
+  "A": "reference",
+  "B": "steer_v32",
+  "C": "native",
+  "D": "frontier",
+  "E": "steer_v33"
+ },
+ "17": {
+  "A": "steer_v33",
+  "B": "native",
+  "C": "frontier",
+  "D": "reference",
+  "E": "steer_v32"
+ },
+ "18": {
+  "A": "frontier",
+  "B": "steer_v33",
+  "C": "reference",
+  "D": "steer_v32",
+  "E": "native"
+ },
+ "19": {
+  "A": "native",
+  "B": "steer_v33",
+  "C": "steer_v32",
+  "D": "reference",
+  "E": "frontier"
+ },
+ "20": {
+  "A": "reference",
+  "B": "frontier",
+  "C": "native",
+  "D": "steer_v32",
+  "E": "steer_v33"
+ }
+}

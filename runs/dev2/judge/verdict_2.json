@@ -1,0 +1,313 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] 1:08, no lyrics found; no English vocals evident"
+   },
+   {
+    "i": 2,
+    "fits": 1,
+    "reason": "[facts] English lyrics, breezy indie-pop like anchor"
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[facts] English lyrics, Laufey retro jazz-pop, same vibe"
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[facts] English lyrics, light bossa-jazz vintage feel"
+   },
+   {
+    "i": 5,
+    "fits": 0,
+    "reason": "[facts] Spanish lyrics (Mu\u00f1equita linda)"
+   },
+   {
+    "i": 6,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": 1,
+    "reason": "[researched: Apple Music/lyrics] English, soft sweet pop-R&B, gentle mood"
+   },
+   {
+    "i": 8,
+    "fits": 1,
+    "reason": "[known] English 1955 vocal jazz standard, vintage mood"
+   },
+   {
+    "i": 9,
+    "fits": 0,
+    "reason": "[facts] no lyrics found; instrumental"
+   },
+   {
+    "i": 10,
+    "fits": 1,
+    "reason": "[facts] English lyrics, light jazz standard"
+   },
+   {
+    "i": 11,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": 1,
+    "reason": "[known] English vocal jazz standard, vintage feel"
+   },
+   {
+    "i": 13,
+    "fits": 1,
+    "reason": "[researched: Artlist/Apple] English acoustic jazz-pop, relaxed warm vibe"
+   },
+   {
+    "i": 14,
+    "fits": 1,
+    "reason": "[researched: songtell/Rolling Stone] English-sung breezy samba-folk pop"
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "[facts] no lyrics found; likely instrumental Portuguese song"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": 1,
+    "reason": "[facts] English vocals, soft retro/indie-pop feel similar to anchor"
+   },
+   {
+    "i": 2,
+    "fits": 1,
+    "reason": "[known] English soft retro-tinged indie pop"
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[known] English piano indie-folk, gentle"
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[known] English retro 50s-style romantic pop"
+   },
+   {
+    "i": 5,
+    "fits": 1,
+    "reason": "[known] English retro-soul indie pop"
+   },
+   {
+    "i": 6,
+    "fits": 0,
+    "reason": "[known] quirky lo-fi art-pop, long 4:55, different vibe"
+   },
+   {
+    "i": 7,
+    "fits": 1,
+    "reason": "[facts] English acoustic indie-folk, soft"
+   },
+   {
+    "i": 8,
+    "fits": 1,
+    "reason": "[known] English gentle folk classic"
+   },
+   {
+    "i": 9,
+    "fits": 1,
+    "reason": "[researched: Artlist] English acoustic jazz-pop, relaxed"
+   },
+   {
+    "i": 10,
+    "fits": 1,
+    "reason": "[researched: Apple/Rolling Stone] English bossa-folk pop"
+   },
+   {
+    "i": 11,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": 1,
+    "reason": "[researched: albumblitz/Bandcamp] English indie-pop, light"
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[researched: web search] couldn't find any info; vibe unverifiable"
+   },
+   {
+    "i": 14,
+    "fits": 1,
+    "reason": "[known] English mellow jazz-pop, 2002"
+   },
+   {
+    "i": 15,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": 1,
+    "reason": "[facts] She & Him, English vocals, same retro pop sound as anchor"
+   },
+   {
+    "i": 2,
+    "fits": 1,
+    "reason": "[facts] She & Him, English vocals, same retro pop sound as anchor"
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[facts] She & Him, English vocals, same retro pop sound as anchor"
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[facts] She & Him, English vocals, same retro pop sound as anchor"
+   },
+   {
+    "i": 5,
+    "fits": 1,
+    "reason": "[facts] She & Him, English vocals, same retro pop sound as anchor"
+   },
+   {
+    "i": 6,
+    "fits": 1,
+    "reason": "[researched: Apple/Rolling Stone] English folk-bossa pop, Liana Flores, breezy"
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 9,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "[known] slow moody dream-pop/darker; not same vibe"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] 1:08, no lyrics found; no English vocals evident"
+   },
+   {
+    "i": 2,
+    "fits": 1,
+    "reason": "[facts] English lyrics, breezy indie-pop like anchor"
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[researched: Apple Music/lyrics] English, soft sweet pop-R&B, gentle mood"
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   },
+   {
+    "i": 5,
+    "fits": 0,
+    "reason": "[facts] no lyrics found; instrumental"
+   },
+   {
+    "i": 6,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": 1,
+    "reason": "[facts] English lyrics, light bossa-jazz vintage feel"
+   },
+   {
+    "i": 8,
+    "fits": 1,
+    "reason": "[known] English vocal jazz standard, vintage feel"
+   },
+   {
+    "i": 9,
+    "fits": 1,
+    "reason": "[researched: Artlist/Apple] English acoustic jazz-pop, relaxed warm vibe"
+   },
+   {
+    "i": 10,
+    "fits": 1,
+    "reason": "[researched: Apple/Rolling Stone] English bossa-folk pop"
+   },
+   {
+    "i": 11,
+    "fits": 1,
+    "reason": "[facts] English lyrics, light jazz standard"
+   },
+   {
+    "i": 12,
+    "fits": 1,
+    "reason": "[researched: albumblitz/Bandcamp] English indie-pop, light"
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[researched: web search] couldn't find any info; vibe unverifiable"
+   },
+   {
+    "i": 14,
+    "fits": 1,
+    "reason": "[known] English soft lo-fi bossa-indie, gentle"
+   },
+   {
+    "i": 15,
+    "fits": 1,
+    "reason": "[facts] English lyrics, gentle vintage jazz-pop feel close to anchor"
+   }
+  ]
+ }
+}

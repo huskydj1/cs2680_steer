@@ -1,0 +1,21 @@
+Notes (request: keep anchor mood, warm gentle Korean acoustic ballad, but more upbeat). Web search was thin for obscure tracks.
+- Snuzzle Would You Stay With Me: searched, nothing found; judged on title/no lyrics.
+- RIO Sweetbitter: searched, nothing; judged on facts.
+- HANRORO Can I Be Me?: searched; confusion theme, indie rock.
+- 1415 When It Snows: searched; no detail, slow ballad per lyrics.
+- Zayvo Lunch Box: searched, nothing; lyrics sweet.
+- Rosenfeld Perfect Blue: searched, nothing (film results).
+- 12BH Ray: searched; EP opener 2:10 only.
+- Dizzy & Fay: searched; piano/voice duo Hooked 2022.
+- DaNTe' Fool: searched, nothing.
+- DAWN Too Much: searched; alt R&B single Aug 2026.
+- BTS Like Animals: searched; slow-burn grungy/trap-hop, ~79 BPM.
+- BTS Merry Go Round: searched; melancholic, quietest track.
+- FINNEAS My Moon My Man: searched; Feist cover, hypnotic intimate pop.
+- Taeyeon Cheers: searched; punchy drums, upbeat guitar.
+- CODE KUNST Sink!: searched, nothing; lyrics dark.
+- Ha Hyun Sang Same Old Song: searched; no track info.
+- DANIEL Hi Bye Goodnight / Ours / Where My Loved One Stayed: searched; same Seoul artist as anchor (Bandcamp).
+- LEEHEESANG Love Shine: searched; dreamy per Viberate.
+- 4BOUT First And Last: searched; Teach You a Lesson OST title track.
+Others judged from knowledge/facts/titles.

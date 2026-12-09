@@ -1,0 +1,390 @@
+{
+ "combination": 1,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] AKMU not yet heard this session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] NewJeans not yet heard this session."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Davichi not yet heard this session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] ROSÉ not yet heard this session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] JENNIE not yet heard this session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] ZXKAI/slxughter not yet heard this session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] hyesoi not yet heard this session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Freya Skye not yet heard this session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] BINI not yet heard this session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Yves not yet heard this session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] aespa/nævis not yet heard this session."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Davichi credited, already heard at track 4."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] BESTie not yet heard this session."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] PATEKO/Kid Wine not yet heard this session."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] NewJeans not yet heard this session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] ROSÉ not yet heard this session."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Loco & Punch not yet heard this session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Crush not yet heard this session."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] AKMU not yet heard this session."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] NewJeans already heard at track 2."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Davichi not yet heard this session."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] NewJeans already heard at track 2."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] PATEKO/Kid Wine not yet heard this session."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] NewJeans not yet heard this session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] ROSÉ not yet heard this session."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Loco & Punch not yet heard this session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Crush not yet heard this session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] AKMU not yet heard this session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Davichi not yet heard this session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] GFRIEND not yet heard this session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] BLACKPINK not yet heard this session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] TWICE not yet heard this session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] WISH not yet heard this session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Hajin not yet heard this session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Lee Hyung Eun not yet heard this session."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Hyun seo Ko not yet heard this session."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Fall In Luv not yet heard this session."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] NewJeans not yet heard this session."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] IU is credited featured artist, already heard."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] NewJeans already heard at track 1."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Anmol Malik et al. not yet heard this session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Darshan Raval et al. not yet heard this session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Tanishk Bagchi et al. not yet heard this session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Arjun/Shirley Setia not yet heard this session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Annie Khalid not yet heard this session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Pragati Nagpal et al. not yet heard this session."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Tanishk Bagchi already heard at track 10."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Hardik Bhardwaj/Scxtch not yet heard this session."
+   }
+  ],
+  "E": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] TAEYEON already heard (anchor)."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] IU already heard before the anchor."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] Rick Astley, a new artist."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] LE SSERAFIM not yet heard this session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] tripleS not yet heard this session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] VIVIZ not yet heard this session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] IVE not yet heard this session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] NewJeans not yet heard this session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] ROSÉ not yet heard this session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] LISA not yet heard this session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] XG not yet heard this session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] ILLIT not yet heard this session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] MEOVV not yet heard this session."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] KiiiKiii not yet heard this session."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] NewJeans already heard at track 8."
+   }
+  ]
+ }
+}

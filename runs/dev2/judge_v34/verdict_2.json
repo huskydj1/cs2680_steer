@@ -1,0 +1,313 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[researched: web] no lyrics, 1:08 snippet; English vocals unconfirmed"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] soft jazzy indie-pop, English lyrics"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] Laufey, same jazz-pop vibe, English"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] English-lyric bossa jazz, soft female vocal"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Spanish lyrics"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English vintage jazz vocal, mellow"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] soft English pop-soul ballad"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] Julie London, English torch jazz"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: web] instrumental, no lyrics"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] English lyrics, light jazz cover"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English soft jazz-pop vocal"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Samara Joy, English vocal jazz"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] English soft acoustic indie"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: web] bossa-tinged folk-pop, English lyrics"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: web] Portuguese bossa standard, no English lyrics"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] She & Him, English vocal, same album/vibe"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[known] Djo psychedelic synth-pop, different vibe"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] Djo synth-pop, different vibe"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[known] Djo synth-pop, different vibe"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[known] Djo synth-pop, different vibe"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] Djo upbeat synth-pop, different vibe"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[known] Wallows indie rock-pop, not retro soft"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] Steve Lacy funk-pop, different vibe"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] Steve Lacy lo-fi R&B, different vibe"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] Malcolm Todd lo-fi bedroom pop, different vibe"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[known] Ekkstacy dark lo-fi, different vibe"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] sombr dark pop, different vibe"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] JVKE piano pop, different vibe"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[known] Dominic Fike alt-pop, different vibe"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[known] Cavetown lo-fi bedroom folk, different vibe"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] She & Him, English vocals, same vibe"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] Gigi Perez acoustic indie, English"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] She & Him, English"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] Mazzy Star dreamy retro folk-pop, English"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] She & Him, English lyrics"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] Lord Huron mellow retro folk, English"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] retro-style soft ballad, English"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] She & Him, English"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Regina Spektor soft piano-folk, English"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] She & Him, English"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] She & Him, English, retro vocal"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] She & Him, English, retro vocal"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] She & Him, English vocal"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] Pretenders mellow classic, English"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] She & Him, English lyrics"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[researched: web] no lyrics, 1:08; English vocals unconfirmed"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] soft jazzy indie-pop, English"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] soft English pop-soul ballad"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] English vintage jazz vocal, mellow"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: web] instrumental, no lyrics"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English soft jazz-pop vocal"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] English-lyric bossa jazz"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] Samara Joy, English vocal jazz"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] English soft acoustic indie"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English, bossa-folk"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English lyrics, light jazz cover"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[researched: web] bossa-tinged, English lyrics"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] English lyrics, soft vocal, mellow pop"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: web] little info; English, short, soft; weak match"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] English standard, bossa jazz arrangement"
+   }
+  ]
+ }
+}

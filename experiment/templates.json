@@ -1,0 +1,12 @@
+{
+  "note": "Fixed 2026-12-06 before any runs. Each template covers a different attribute; none pushes an attribute opposite to another. At track 3 of a run the listener fills the chosen template from the track playing.",
+  "templates": [
+    {"id": "artist",     "text": "More songs by [this artist]."},
+    {"id": "language",   "text": "Same vibe as this, but in [another language]."},
+    {"id": "older",      "text": "Older songs like this one, from before 2015."},
+    {"id": "upbeat",     "text": "Keep this mood, but more upbeat."},
+    {"id": "instrumental","text": "Instrumental versions of songs like this."},
+    {"id": "same_source","text": "More from the same [drama / film / album] as this."},
+    {"id": "variety",    "text": "More variety: no artist I've already heard this session."}
+  ]
+}

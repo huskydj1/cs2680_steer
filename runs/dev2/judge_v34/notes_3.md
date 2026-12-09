@@ -1,0 +1,6 @@
+- Damons year josee! mood: web search found nothing specific; relied on packet facts (2:04 Korean mellow dreamy indie).
+- Zayvo Lunch Box: searched genre/mood, nothing found; unplaced, judged not fit.
+- V Winter Bear: searched; slow sparse lullaby, tempo very slow -> not upbeat.
+- Damons year yours: searched, nothing found; known as gentle mid-tempo, no more upbeat.
+- Other tracks (ballads, R&B, OSTs, K-pop dance) placed from knowledge/packet facts; K-pop session D is upbeat but mood unlike josee!.
+- Clockwork Whirl, HONG KONG judged more upbeat indie/band pop with similar nostalgic mood.

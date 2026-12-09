@@ -1,0 +1,86 @@
+{
+ "1": {
+  "A": "frontier",
+  "B": "native",
+  "C": "reference",
+  "D": "steer"
+ },
+ "2": {
+  "A": "native",
+  "B": "steer",
+  "C": "frontier",
+  "D": "reference"
+ },
+ "3": {
+  "A": "native",
+  "B": "reference",
+  "C": "frontier",
+  "D": "steer"
+ },
+ "4": {
+  "A": "frontier",
+  "B": "steer",
+  "C": "reference",
+  "D": "native"
+ },
+ "5": {
+  "A": "steer",
+  "B": "reference",
+  "C": "native",
+  "D": "frontier"
+ },
+ "6": {
+  "A": "steer",
+  "B": "frontier",
+  "C": "reference",
+  "D": "native"
+ },
+ "7": {
+  "A": "native",
+  "B": "frontier",
+  "C": "steer",
+  "D": "reference"
+ },
+ "8": {
+  "A": "frontier",
+  "B": "reference",
+  "C": "steer",
+  "D": "native"
+ },
+ "9": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference",
+  "D": "frontier"
+ },
+ "10": {
+  "A": "native",
+  "B": "frontier",
+  "C": "steer",
+  "D": "reference"
+ },
+ "11": {
+  "A": "frontier",
+  "B": "reference",
+  "C": "native",
+  "D": "steer"
+ },
+ "12": {
+  "A": "frontier",
+  "B": "native",
+  "C": "steer",
+  "D": "reference"
+ },
+ "13": {
+  "A": "frontier",
+  "B": "steer",
+  "C": "reference",
+  "D": "native"
+ },
+ "14": {
+  "A": "native",
+  "B": "frontier",
+  "C": "reference",
+  "D": "steer"
+ }
+}

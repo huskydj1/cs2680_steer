@@ -1,0 +1,390 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Instrumental of the anchor Saturn."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Kill Bill, similar vibe."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] String quartet instrumental of SZA's Good Days."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] String quartet instrumental of SZA's Good Days."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Good Days."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Instrumental of Lauv's I Like Me Better, similar pop."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Piano instrumental of a similar R&B-pop song."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[researched: raygum] Original jazz-hop instrumental, not a version of a similar song."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Instrumental lofi version of SZA's Good Days."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Good Days."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Snooze."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Piano instrumental of SZA's Kill Bill."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] SZA's Blind is a vocal track, not an instrumental."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Lauv's Easy Love has vocals."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: rova] No evidence it is an instrumental version of a similar song."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Vocal track, not instrumental."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Vocal track, and a repeat."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[researched: web] Unconfirmed as instrumental version of a similar song."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Instrumental of the anchor Saturn."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Snooze."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[researched: last.fm] Unconfirmed 1-minute track, not a known instrumental version."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Instrumental version of Olivia Dean's R&B-pop song, with backing vocals."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web] Unconfirmed as instrumental version of a similar song."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Instrumental of SZA's Blind."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Long lofi study mix, not a version of a song."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Long lofi study mix, not a version of a song."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Long lofi study mix, not a version of a song."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Generic lofi study mix, not an instrumental version."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Labelled instrumental version of a song, R&B-hop style."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Long ambient work mix, not a song version."
+   }
+  ],
+  "E": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web] Unconfirmed as instrumental version of a similar song."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: guitartwitt] Chords exist, so it is a vocal song."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Vocal track."
+   }
+  ]
+ }
+}

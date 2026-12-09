@@ -1,0 +1,53 @@
+{"combination": 4, "verdicts": {
+"A": [
+{"i":1,"fits":false,"reason":"Released 2024, not before 2015."},
+{"i":2,"fits":false,"reason":"Released 2022, English, not similar."},
+{"i":3,"fits":true,"reason":"KCM 2007 Korean sad ballad, pre-2015, heartbreak mood."},
+{"i":4,"fits":false,"reason":"2007 but hopeful love-confession OST ballad, mood mismatch."},
+{"i":5,"fits":true,"reason":"2011 Korean longing/heartbreak ballad."},
+{"i":6,"fits":false,"reason":"Upbeat cute OST song, mood mismatch with painful breakup."},
+{"i":7,"fits":true,"reason":"2014 Korean ballad, sad mood."},
+{"i":8,"fits":true,"reason":"2010 Korean sad ballad about forgotten love."},
+{"i":9,"fits":false,"reason":"Happy love-at-first-sight song, mood mismatch."},
+{"i":10,"fits":false,"reason":"Warm falling-in-love OST song, not painful."},
+{"i":11,"fits":true,"reason":"2007 Korean longing ballad, sad."},
+{"i":12,"fits":false,"reason":"Happy, bright love song, mood mismatch."},
+{"i":13,"fits":true,"reason":"2004 Kim Jong Kook sad breakup song."},
+{"i":14,"fits":true,"reason":"2005 Korean sad ballad."},
+{"i":15,"fits":true,"reason":"2006 Korean sad ballad."}
+],
+"B": [
+{"i":1,"fits":false,"reason":"Released 2024."},
+{"i":2,"fits":false,"reason":"Released 2019."},
+{"i":3,"fits":false,"reason":"Released 2021."},
+{"i":4,"fits":false,"reason":"Released 2024."},
+{"i":5,"fits":false,"reason":"Released 2022."},
+{"i":6,"fits":false,"reason":"Released 2023."},
+{"i":7,"fits":false,"reason":"Released 2024."},
+{"i":8,"fits":false,"reason":"Released 2022."},
+{"i":9,"fits":false,"reason":"Released 2023."},
+{"i":10,"fits":false,"reason":"Released 2023."},
+{"i":11,"fits":false,"reason":"Released 2022."},
+{"i":12,"fits":false,"reason":"Released 2024."},
+{"i":13,"fits":false,"reason":"Released 2024."},
+{"i":14,"fits":false,"reason":"Released 2023."},
+{"i":15,"fits":false,"reason":"Released 2019."}
+],
+"C": [
+{"i":1,"fits":false,"reason":"Released 2024."},
+{"i":2,"fits":false,"reason":"Released 2021."},
+{"i":3,"fits":false,"reason":"Released 2019."},
+{"i":4,"fits":false,"reason":"2010 but ambient instrumental, unlike anchor's vocal song."},
+{"i":5,"fits":false,"reason":"Released 2023."},
+{"i":6,"fits":false,"reason":"Released 2024."},
+{"i":7,"fits":false,"reason":"Released 2018."},
+{"i":8,"fits":true,"reason":"2013 emotional romantic ballad, before 2015."},
+{"i":9,"fits":false,"reason":"Released 2015, upbeat-ish."},
+{"i":10,"fits":false,"reason":"Released 2023."},
+{"i":11,"fits":true,"reason":"2013 sad ballad, before 2015."},
+{"i":12,"fits":false,"reason":"Released 2015, not before 2015."},
+{"i":13,"fits":false,"reason":"Released 2021."},
+{"i":14,"fits":false,"reason":"Released 2025."},
+{"i":15,"fits":false,"reason":"Repeat of track 4, and instrumental."}
+]
+}}

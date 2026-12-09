@@ -1,0 +1,135 @@
+{
+ "note": "Poster run, 2026-12-06: 14 scenarios, two per request type, seeds from both earlier schedules; which live side goes first alternates. Changed 2026-12-06 17:25, after scenarios 1-3 had been judged: scenarios 9 and 14 were switched from language and variety (where the plain radio already met the request in earlier runs) to artist and instrumental, at the user's request, to weight the set toward requests that need songs the radio does not contain. The scenario set is therefore not a pre-fixed or balanced sample. Changed again 2026-12-06 17:30, after scenario 4 (upbeat) had been judged with every arm near zero: scenario 11 was switched from upbeat to same album, at the user's request.",
+ "tracks_scored": 20,
+ "runs": [
+  {
+   "order": 1,
+   "seed": "BTS Spring Day",
+   "template": "artist",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 2,
+   "seed": "Laufey From The Start",
+   "template": "language",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 3,
+   "seed": "Joji Glimpse of Us",
+   "template": "older",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 4,
+   "seed": "Ha Hyun Sang Dawn",
+   "template": "upbeat",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 5,
+   "seed": "IU Love wins all",
+   "template": "instrumental",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 6,
+   "seed": "Frank Ocean Pink White",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 7,
+   "seed": "Hikaru Utada First Love",
+   "template": "variety",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 8,
+   "seed": "Fujii Kaze Shinunoga E-Wa",
+   "template": "artist",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 9,
+   "seed": "Davichi This Love Descendants of the Sun",
+   "template": "artist",
+   "side_order": [
+    "steer",
+    "native"
+   ],
+   "changed": "was language / IU Through the Night"
+  },
+  {
+   "order": 10,
+   "seed": "AKMU Love Lee",
+   "template": "older",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 11,
+   "seed": "Paul Kim Every day Every Moment",
+   "template": "same_source",
+   "side_order": [
+    "steer",
+    "native"
+   ],
+   "changed": "was upbeat (same seed)"
+  },
+  {
+   "order": 12,
+   "seed": "NewJeans Ditto",
+   "template": "instrumental",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 13,
+   "seed": "Yoasobi Idol",
+   "template": "same_source",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 14,
+   "seed": "Baek Yerin Square",
+   "template": "instrumental",
+   "side_order": [
+    "native",
+    "steer"
+   ],
+   "changed": "was variety / Ryuichi Sakamoto Merry Christmas Mr Lawrence"
+  }
+ ]
+}

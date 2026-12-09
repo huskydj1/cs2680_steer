@@ -1,0 +1,53 @@
+{"combination": 17, "verdicts": {
+"A": [
+{"i":1,"fits":true,"reason":"Yoko Kanno, new artist"},
+{"i":2,"fits":true,"reason":"Masahiro Tokuda, new artist"},
+{"i":3,"fits":true,"reason":"First Joe Hisaishi track in session"},
+{"i":4,"fits":true,"reason":"Moayad Aljabal, new artist"},
+{"i":5,"fits":true,"reason":"Tatsuro Yokoyama, new artist"},
+{"i":6,"fits":true,"reason":"Yoko Shimomura, new artist"},
+{"i":7,"fits":false,"reason":"Joe Hisaishi already heard in track 3"},
+{"i":8,"fits":true,"reason":"Misaki Iwamura, new artist"},
+{"i":9,"fits":true,"reason":"Sleeping Phoenix, new artist"},
+{"i":10,"fits":true,"reason":"Yuji Nomi, new artist"},
+{"i":11,"fits":false,"reason":"Joe Hisaishi repeated"},
+{"i":12,"fits":true,"reason":"Michael Giacchino, new artist"},
+{"i":13,"fits":true,"reason":"Andrea Vanzo, new artist"},
+{"i":14,"fits":true,"reason":"Kaze no Mori, new artist"},
+{"i":15,"fits":false,"reason":"Joe Hisaishi repeated"}
+],
+"B": [
+{"i":1,"fits":true,"reason":"HOYO-MiX, new artist"},
+{"i":2,"fits":true,"reason":"Yoko Kanno, new artist"},
+{"i":3,"fits":true,"reason":"First Joe Hisaishi track in session"},
+{"i":4,"fits":true,"reason":"Masahiro Tokuda, new artist"},
+{"i":5,"fits":true,"reason":"Moayad Aljabal, new artist"},
+{"i":6,"fits":true,"reason":"Carlos Rafael Rivera, new artist"},
+{"i":7,"fits":false,"reason":"Joe Hisaishi already heard in track 3"},
+{"i":8,"fits":true,"reason":"Yuji Nomi, new artist"},
+{"i":9,"fits":true,"reason":"Tatsuro Yokoyama, new artist"},
+{"i":10,"fits":true,"reason":"First Yoko Shimomura track"},
+{"i":11,"fits":false,"reason":"Joe Hisaishi repeated"},
+{"i":12,"fits":true,"reason":"Misaki Iwamura, new artist"},
+{"i":13,"fits":true,"reason":"Piano Echoes, new artist"},
+{"i":14,"fits":false,"reason":"Yoko Shimomura already heard in track 10"},
+{"i":15,"fits":false,"reason":"Joe Hisaishi repeated"}
+],
+"C": [
+{"i":1,"fits":true,"reason":"Andrew Skeet, new artist"},
+{"i":2,"fits":true,"reason":"Geek Music, new artist"},
+{"i":3,"fits":true,"reason":"Raymusique, new artist"},
+{"i":4,"fits":true,"reason":"Nobuo Uematsu, new artist"},
+{"i":5,"fits":true,"reason":"Kevin Penkin, new artist"},
+{"i":6,"fits":true,"reason":"Mariachi Entertainment System, new artist"},
+{"i":7,"fits":true,"reason":"Masahiro Tokuda, new artist"},
+{"i":8,"fits":false,"reason":"Unknown artist and track, cannot verify novelty"},
+{"i":9,"fits":true,"reason":"haruka nakamura, new artist"},
+{"i":10,"fits":true,"reason":"First J Dilla track"},
+{"i":11,"fits":true,"reason":"Blu, Madlib, MED are new artists"},
+{"i":12,"fits":false,"reason":"J Dilla already heard in track 10"},
+{"i":13,"fits":true,"reason":"Shing02, new artist"},
+{"i":14,"fits":false,"reason":"J Dilla repeated"},
+{"i":15,"fits":true,"reason":"Fat Jon, new artist"}
+]
+}}

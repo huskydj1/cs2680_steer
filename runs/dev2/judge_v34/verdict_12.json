@@ -1,0 +1,313 @@
+{
+ "combination": 12,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: Wikipedia/Dork] Official EARFQUAKE video upload, IGOR track."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Album CHROMAKOPIA, not IGOR."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Tommy Richman, different album, not IGOR."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] SZA, album SOS Deluxe, not IGOR."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Dominic Fike, different album."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] Frank Ocean Lost, Channel Orange, not IGOR."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] KAKO, different album."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Loco, different album."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Crush, different album."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] IGOR album track, first play in session."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] This is the anchor track itself."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Hotel Ugly, different album."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Miguel, different album."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Leon Thomas, different album."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Repeat of EARFQUAKE already played in this session."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Anchor track itself."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Mavi, different album."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] DDK & BREY10, different album."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: Wikipedia/Dork] Official EARFQUAKE video upload, IGOR track."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] A BOY IS A GUN* is on IGOR; packet album IGOR."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] IGOR album track, same album as anchor."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Kendrick Lamar, album not IGOR."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Kendrick Lamar, album not IGOR."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Kendrick Lamar, album not IGOR."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Kendrick Lamar, album not IGOR."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Not from IGOR album."
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "scenarios": 14,
+ "fit_steer": [
+  0.546,
+  0.386,
+  0.704
+ ],
+ "fit_opus": [
+  0.275,
+  0.129,
+  0.45
+ ],
+ "fit_native": [
+  0.239,
+  0.1,
+  0.404
+ ],
+ "fit_radio": [
+  0.154,
+  0.036,
+  0.307
+ ],
+ "diff_steer_opus": [
+  0.271,
+  0.096,
+  0.446
+ ],
+ "diff_steer_native": [
+  0.307,
+  0.129,
+  0.489
+ ],
+ "diff_steer_radio": [
+  0.393,
+  0.221,
+  0.564
+ ],
+ "steering": {
+  "steer": 0.612,
+  "opus": 0.284,
+  "native": 0.228,
+  "radio": 0.142
+ },
+ "diff_steering_steer_opus": [
+  0.328,
+  0.167,
+  0.485
+ ],
+ "diff_steering_steer_native": [
+  0.384,
+  0.198,
+  0.581
+ ],
+ "diff_steering_steer_radio": [
+  0.47,
+  0.277,
+  0.666
+ ],
+ "handoff": {
+  "steer": 0.52,
+  "opus": 0.423,
+  "native": 0.383,
+  "radio": 0.244
+ },
+ "diff_handoff_steer_opus": [
+  0.097,
+  -0.256,
+  0.463
+ ],
+ "diff_handoff_steer_native": [
+  0.137,
+  -0.163,
+  0.448
+ ],
+ "diff_handoff_steer_radio": [
+  0.277,
+  0.031,
+  0.541
+ ],
+ "cost_steer": 0.0402,
+ "cost_opus": 0.511,
+ "hours": 17.1
+}

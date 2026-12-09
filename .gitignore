@@ -1,0 +1,13 @@
+# secrets: never commit
+.env
+.serve_key
+.ytm_token
+# local
+.venv/
+__pycache__/
+.DS_Store
+*.log.tmp
+infra/serve_up.log
+runs/serve_up.log
+runs/app.log
+data/record.log

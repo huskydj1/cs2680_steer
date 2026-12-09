@@ -1,0 +1,292 @@
+{
+ "combinations_scored": 20,
+ "missing_verdicts": [],
+ "fit_reference": [
+  0.267,
+  0.13,
+  0.42
+ ],
+ "fit_native": [
+  0.333,
+  0.199,
+  0.483
+ ],
+ "fit_steer": [
+  0.661,
+  0.511,
+  0.793
+ ],
+ "diff_steer_minus_native": [
+  0.328,
+  0.164,
+  0.488
+ ],
+ "wins_steer_vs_native": "15 better, 1 tied, 4 worse",
+ "diff_steer_minus_reference": [
+  0.395,
+  0.205,
+  0.578
+ ],
+ "wins_steer_vs_reference": "13 better, 4 tied, 3 worse",
+ "diff_native_minus_reference": [
+  0.067,
+  -0.006,
+  0.151
+ ],
+ "wins_native_vs_reference": "11 better, 2 tied, 7 worse",
+ "effort_native": {
+  "taps_mean": 20.8,
+  "messages_mean": 0,
+  "followups_mean": 0,
+  "runs_with_no_followup": 20
+ },
+ "effort_steer": {
+  "taps_mean": 2.6,
+  "messages_mean": 1.9,
+  "followups_mean": 0.9,
+  "runs_with_no_followup": 13
+ },
+ "latency_s_steer": {
+  "first_message_median": 9.58,
+  "first_message_p90": 19.4,
+  "all_messages_median": 6.97,
+  "review_median": 0.59,
+  "review_p90": 8.04,
+  "reviews_with_no_change": 0.56
+ },
+ "cost_steer": {
+  "tokens_per_listening_hour": 256392,
+  "usd_per_listening_hour_at_openrouter_price": 0.0321,
+  "agent_steps_per_turn_mean": 3.32,
+  "tool_calls_per_run": {
+   "search_songs": 19.8,
+   "add_to_queue": 9.8,
+   "remove_from_queue": 8.1,
+   "inspect_tracks": 4.8,
+   "check_ai_artist": 1.9,
+   "save_note": 0.9,
+   "get_queue": 0.8,
+   "get_related": 0.7,
+   "get_session_history": 0.7,
+   "get_artist": 0.2,
+   "musicbrainz_lookup": 0.1,
+   "read_notes": 0.1
+  }
+ },
+ "listener_agreement_with_judge": {
+  "native": 0.772,
+  "steer": 0.759
+ },
+ "by_template": {
+  "columns": [
+   "reference",
+   "native",
+   "steer",
+   "n"
+  ],
+  "language": [
+   0.69,
+   0.67,
+   0.6,
+   3
+  ],
+  "upbeat": [
+   0.38,
+   0.37,
+   0.29,
+   3
+  ],
+  "older": [
+   0.04,
+   0.18,
+   0.82,
+   3
+  ],
+  "artist": [
+   0.07,
+   0.16,
+   0.84,
+   3
+  ],
+  "same_source": [
+   0,
+   0.07,
+   0.37,
+   3
+  ],
+  "variety": [
+   0.8,
+   0.73,
+   0.87,
+   2
+  ],
+  "instrumental": [
+   0.07,
+   0.28,
+   0.91,
+   3
+  ]
+ },
+ "per_combination": [
+  {
+   "order": 1,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 0.73,
+   "native": 0.93,
+   "steer": 0.53
+  },
+  {
+   "order": 2,
+   "template": "language",
+   "goal": "Same vibe as this, but in English.",
+   "reference": 0.33,
+   "native": 0.27,
+   "steer": 0.33
+  },
+  {
+   "order": 3,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.07,
+   "native": 0.13,
+   "steer": 0.07
+  },
+  {
+   "order": 4,
+   "template": "older",
+   "goal": "Find older songs like 'So painful' by PATEKO, from before 2015.",
+   "reference": 0,
+   "native": 0.13,
+   "steer": 0.53
+  },
+  {
+   "order": 5,
+   "template": "artist",
+   "goal": "More songs by IU.",
+   "reference": 0.07,
+   "native": 0.21,
+   "steer": 0.93
+  },
+  {
+   "order": 6,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0.14,
+   "steer": 0.43
+  },
+  {
+   "order": 7,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.73,
+   "native": 0.86,
+   "steer": 0.8
+  },
+  {
+   "order": 8,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0,
+   "steer": 0
+  },
+  {
+   "order": 9,
+   "template": "artist",
+   "goal": "More songs by TAEYEON.",
+   "reference": 0.13,
+   "native": 0.07,
+   "steer": 0.73
+  },
+  {
+   "order": 10,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.33,
+   "native": 0.13,
+   "steer": 0
+  },
+  {
+   "order": 11,
+   "template": "variety",
+   "goal": "More variety: no artist I've already heard this session.",
+   "reference": 0.8,
+   "native": 0.73,
+   "steer": 0.93
+  },
+  {
+   "order": 12,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0.07,
+   "steer": 0.67
+  },
+  {
+   "order": 13,
+   "template": "older",
+   "goal": "Find older songs like \"My Love Mine All Mine\" by Mitski, from before 2015.",
+   "reference": 0.07,
+   "native": 0.4,
+   "steer": 1
+  },
+  {
+   "order": 14,
+   "template": "instrumental",
+   "goal": "Find instrumental versions of songs like Seeping in (feat. U SungEun) by SHIN YONGJAE.",
+   "reference": 0.07,
+   "native": 0.13,
+   "steer": 0.8
+  },
+  {
+   "order": 15,
+   "template": "instrumental",
+   "goal": "Find instrumental versions of songs like 'Pieces' by Taeyeon.",
+   "reference": 0.13,
+   "native": 0.71,
+   "steer": 1
+  },
+  {
+   "order": 16,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 1,
+   "native": 0.8,
+   "steer": 0.93
+  },
+  {
+   "order": 17,
+   "template": "variety",
+   "goal": "More variety: no artist I've already heard this session.",
+   "reference": 0.8,
+   "native": 0.73,
+   "steer": 0.8
+  },
+  {
+   "order": 18,
+   "template": "instrumental",
+   "goal": "Find instrumental versions of songs similar to IU's 'Never Ending Story'.",
+   "reference": 0,
+   "native": 0,
+   "steer": 0.93
+  },
+  {
+   "order": 19,
+   "template": "artist",
+   "goal": "More songs by IU.",
+   "reference": 0,
+   "native": 0.2,
+   "steer": 0.87
+  },
+  {
+   "order": 20,
+   "template": "older",
+   "goal": "Find older songs like 'Parachute' by TAEYEON, from before 2015.",
+   "reference": 0.07,
+   "native": 0,
+   "steer": 0.93
+  }
+ ]
+}

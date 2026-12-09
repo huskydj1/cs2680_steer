@@ -1,0 +1,236 @@
+{
+ "combination": 3,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "Light, warm, brisk acoustic pop; keeps gentle mood but livelier"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "Slow jazzy ballad"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Is the anchor itself"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "Same artist, mellow but brighter and livelier summery groove"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Soft instrumental, not clearly more upbeat"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Soft lo-fi instrumental, not more upbeat"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "Soft OST track, not more upbeat"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "Repeat of the anchor"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "Repeat of a track already played"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "Gentle, warm and sunny acoustic pop; keeps mood, lighter"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Energetic and cheery, loses the mellow mood"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Unidentified track, cannot verify"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "Aggressive dance-pop, loses the mellow mood"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Unidentified track, cannot verify"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Unidentified track, cannot verify"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "Loud party/dance track, does not keep the mellow mood"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "Light, warm and brisk acoustic pop; keeps mood but livelier"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "Mellow or slow, not more upbeat than the anchor"
+   }
+  ]
+ }
+}

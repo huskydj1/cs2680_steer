@@ -1,0 +1,1 @@
+Searched 'Choi Yoo-ri Promise instrumental': Promise (Inst.) exists as Part 9 track 2 (d-addicts). None of the 16 session tracks is it; all are other songs/artists. Track 5 is an Inst. of Ailee's song, wrong song.

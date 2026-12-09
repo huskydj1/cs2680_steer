@@ -1,0 +1,1 @@
+No web lookups: request is about artist repetition, settled by packet credited-artist facts. Heard before: Justin Hurwitz, Joe Hisaishi. Each session checked in order against prior artists (credited artists incl. collaborations, e.g. Chet Baker & Stan Getz repeats Chet Baker; Ella Fitzgerald & Joe Pass repeats Ella).

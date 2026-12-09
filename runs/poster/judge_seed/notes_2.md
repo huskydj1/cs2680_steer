@@ -1,0 +1,12 @@
+Anchor: soft instrumental jazzy/acoustic track; request = same vibe with English vocals.
+- Suss von Ahn Alone Again, Naturally: searched; jazz singer-songwriter cover, no confirmation of English vocals on this track (packet: no lyrics found). Not fit.
+- grentperez & Lyn Lapid Room For You: searched; mellow dreamy indie pop, English.
+- Rick Hale Fly Me to the Moon/Lucky mash-up: searched; found listing only; lyrics English, jazzy standard.
+- Anthony Lazaro Sunday Breakfast: searched; acoustic/jazz-pop artist, English lyrics.
+- w3madeit remix of Olivia Dean: searched; no info on remix; likely beat-driven remix, vibe unconfirmed.
+- Stella Cole As Time Goes By: searched; vocal jazz trio standards album (Imagination).
+- Milena Where to Begin: searched; Korean singer, 2025 album, jazz/lo-fi pop, English lyrics.
+- cafune Tek It acoustic: searched; acoustic session version of mellow indie song, English.
+- Jason LaPierre & Sarah Kang Love Takes Time: searched; LaPierre jazz singer; no direct listing; lyrics English ballad.
+- Luca minor Foolish heart: searched; no direct listing; lyrics English, jazz standards series.
+- Others (bossa lounge covers, Billie Holiday, Lisa Ono, Karen Mok, Diana Panton, Laufey tracks): known jazz/bossa English vocals.

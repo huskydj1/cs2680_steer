@@ -1,0 +1,236 @@
+{
+ "combination": 1,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "Track unidentified, cannot verify Korean vocals"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Track unidentified, cannot verify Korean vocals"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Track unidentified, cannot verify Korean vocals"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "Korean/English mix, breezy pop feel"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "Korean vocals, light pop"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Instrumental version, no vocals"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "Aggressive hip-hop, not same vibe"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Bright dance-pop, mostly English hook"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "English/Arabic vocals, not Korean"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "Korean acoustic ballad"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "No lyrics info; language unverified"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "No lyrics info; Korean vocals unverified"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "Korean/English, mellow Taeyeon"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "No lyrics info; Korean vocals unverified"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "No lyrics info; Korean vocals unverified"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "Korean/English, mellow Taeyeon"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Language unverified, no lyrics found"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "Korean/English, mellow Taeyeon"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "Korean vocals, mellow similar feel"
+   }
+  ]
+ }
+}

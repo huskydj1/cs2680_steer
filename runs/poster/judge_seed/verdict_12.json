@@ -1,0 +1,107 @@
+{
+ "combination": 12,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Vocal English lyrics."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Vocal ITZY song with lyrics."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, couldn't verify further."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[researched: allkpop/bandwagon] Vocal K-pop debut single by cosmosy, not instrumental."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental; searches found nothing contrary."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: bandcamp] Fan remix of vocal song; vocals retained, not instrumental."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Vocal track with lyrics; not an instrumental version."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: web] City pop fan remix keeps NewJeans vocals; not instrumental."
+   }
+  ]
+ }
+}

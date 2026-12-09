@@ -1,0 +1,102 @@
+{
+ "combination": 9,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] IU is the credited artist."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] IU is the credited artist."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] IU is the credited artist."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] IU is the credited artist."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Credited artist is not IU."
+   }
+  ]
+ }
+}

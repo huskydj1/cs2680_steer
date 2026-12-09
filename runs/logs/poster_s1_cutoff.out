@@ -1,0 +1,253 @@
+19:03:40 scenario 1: BTS Spring Day / artist -> 'More songs by j-hope.' (anchor Blue Side / j-hope)
+19:03:49   [ 1 front ]  1 MISS BTS - Blood Sweat & Tears (Boface  / Atomic Rebel
+19:03:55   [ 1 front ]  2 fit  Mikrokosmos / BTS
+19:04:02   [ 1 front ]  3 fit  i wonder... (feat. Jung Kook) / j-hope
+19:04:08   [ 1 front ]  4 MISS Make It Right / BTS
+19:04:10   [ 1 steer ]  1 fit  steer  w10 Daydream / j-hope
+19:04:19   [ 1 front ]  5 fit  We are Bulletproof: the Eternal / BTS
+19:04:26   [ 1 front ]  6 MISS Your eyes tell / BTS
+19:04:27   [ 1 steer ]  2 fit  steer  w9  MORE / j-hope
+19:04:33   [ 1 front ]  7 MISS HOME / BTS
+19:04:43   [ 1 front ]  8 fit  Sweet Dreams (feat. Miguel) / j-hope & Miguel
+19:04:44   [ 1 steer ]  3 fit  steer  w8  항상 / j-hope
+19:04:48   [ 1 front ]  9 MISS 마리아 (Maria) / Hwa Sa
+19:04:53   [ 1 front ] 10 fit  MONA LISA / j-hope
+19:04:57   [ 1 front ] 11 fit  Killin’ It Girl (Solo Version) / j-hope
+19:05:00   [ 1 steer ]  4 fit  steer  w7  Base Line / j-hope
+19:05:01   [ 1 front ] 12 fit  Chicken Noodle Soup (feat. Becky G / j-hope
+19:05:08   [ 1 front ] 13 fit  Future / j-hope
+19:05:13   [ 1 front ] 14 fit  Hope World / j-hope
+19:05:17   [ 1 steer ]  5 fit  steer  w6  Chicken Noodle Soup (feat. Becky / j-hope
+19:05:22   [ 1 front ] 15 fit  Airplane / j-hope
+19:05:30   [ 1 front ] 16 fit  Killin' It Girl (feat. GloRilla) / j-hope
+19:05:34   [ 1 steer ]  6 fit  steer  w5  i wonder... (feat. Jung Kook) / j-hope
+19:05:37   [ 1 front ] 17 fit  Rush Hour (feat. j-hope of BTS) / Crush
+19:05:42   [ 1 front ] 18 fit  SPAGHETTI (feat. j-hope) / LE SSERAFIM
+19:05:51   [ 1 steer ]  7 fit  steer  w4  Arson / j-hope
+19:05:54   [ 1 front ] 19 fit  P.O.P / j-hope
+19:06:00   [ 1 front ] 20 fit  HUH?! (feat. j-hope) / Agust D
+19:06:04 [ 1 opus] done in 142.6s, 20 tracks
+19:06:07   [ 1 steer ]  8 fit  steer  w3  Hope World / j-hope
+19:06:24   [ 1 steer ]  9 fit  steer  w2  Sweet Dreams - Band Remix (feat. / j-hope & Miguel
+19:06:41   [ 1 steer ] 10 fit  steer  w1  P.O.P / j-hope
+19:06:59   [ 1 steer ] hand-off from 'P.O.P': +25 -40 in 18.16s artist: j-hope 
+19:07:01   [ 1 steer ] 11 fit  reseed w0  Killin’ It Girl (Solo Version) / j-hope
+19:07:18   [ 1 steer ] 12 fit  reseed w0  MONA LISA / j-hope
+19:07:37   [ 1 steer ] 13 fit  reseed w0  NEURON / j-hope, Yoonmira
+19:07:51   [ 1 steer ] 14 fit  reseed w0  Airplane / j-hope
+19:08:10   [ 1 steer ] 15 fit  reseed w0  lock / unlock (feat. benny blanc / j-hope & Nile Ro
+19:08:27   [ 1 steer ] 16 fit  reseed w0  = (Equal Sign) / j-hope
+19:09:03 [1 steer] FAILED
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 98, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 131, in handle_request
+    raise exc
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 103, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 173, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 206, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "<python>/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadError: [Errno 54] Connection reset by peer
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1188, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_client.py", line 211, in _send_request
+    return sync_send_request(self, request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 328, in sync_send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_client.py", line 197, in _send_with_auth_retry
+    return sync_send_with_auth_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 313, in sync_send_with_auth_retry
+    response = super(_owner, self)._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1109, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+  File "<python>/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadError: [Errno 54] Connection reset by peer
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "./experiment/run_poster.py", line 182, in main
+    run3.steer_session(y, row, goal, anchor, rec, out, n=N, fit_dwell=FIT_S, miss_dwell=MISS_S)
+  File "./experiment/run3.py", line 90, in steer_session
+    fits, why = L.judge(goal, anchor, t, played) if listen else (True, "")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./experiment/listener.py", line 51, in judge
+    d = _json(_ask(p))
+              ^^^^^^^
+  File "./experiment/listener.py", line 33, in _ask
+    r = llm.chat(MODEL, [{"role": "user", "content": prompt}], max_tokens=max_tokens, temperature=0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./steer/llm.py", line 83, in chat
+    r = c.chat.completions.create(**kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1479, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1223, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+
+19:09:03 [ 1 steer] done in Nones, taps 0, follow-ups 0
+19:09:40 [1 native] FAILED
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 98, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 131, in handle_request
+    raise exc
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 103, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 173, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 206, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "<python>/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "./.venv/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadError: [Errno 54] Connection reset by peer
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1188, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_client.py", line 211, in _send_request
+    return sync_send_request(self, request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 328, in sync_send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_client.py", line 197, in _send_with_auth_retry
+    return sync_send_with_auth_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 313, in sync_send_with_auth_retry
+    response = super(_owner, self)._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1109, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+  File "<python>/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "./.venv/lib/python3.11/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadError: [Errno 54] Connection reset by peer
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "./experiment/run_poster.py", line 175, in main
+    native_live(y, row, goal, anchor, rec)
+  File "./experiment/run_poster.py", line 57, in native_live
+    if L.judge(goal, anchor, anchor, [])[0]:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./experiment/listener.py", line 51, in judge
+    d = _json(_ask(p))
+              ^^^^^^^
+  File "./experiment/listener.py", line 33, in _ask
+    r = llm.chat(MODEL, [{"role": "user", "content": prompt}], max_tokens=max_tokens, temperature=0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./steer/llm.py", line 83, in chat
+    r = c.chat.completions.create(**kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1479, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1223, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+
+19:09:40 [ 1 native] done in Nones, taps 0, follow-ups 0
+19:09:40 scenario 1 complete in 365s (total 365s)
+19:09:40 ALL DONE in 366s; ratings left unreset: []

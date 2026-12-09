@@ -1,0 +1,77 @@
+{
+ "name": "artist2",
+ "minutes": 0.6,
+ "runs": 3,
+ "fit_while_steering": 1,
+ "plain_radio_same_tracks": 0,
+ "handed_off": "3 of 3",
+ "fit_after_handoff": 1,
+ "plain_radio_same_tracks_after": 0,
+ "window_tracks_kept_from_radio": 0,
+ "followups_per_run": 0,
+ "null_runs_untouched": "2 of 2",
+ "errors": 0,
+ "per_run": [
+  {
+   "order": 5,
+   "template": "artist",
+   "error": false,
+   "fit_window": 1,
+   "radio_at_window": 0,
+   "fit_after": 1,
+   "radio_at_after": 0,
+   "window_from_radio": 0,
+   "handed_off_at": 11,
+   "followups": 0,
+   "first_message_s": 8.21,
+   "removed": 10,
+   "added": 24
+  },
+  {
+   "order": 9,
+   "template": "artist",
+   "error": false,
+   "fit_window": 1,
+   "radio_at_window": 0,
+   "fit_after": 1,
+   "radio_at_after": 0,
+   "window_from_radio": 0,
+   "handed_off_at": 11,
+   "followups": 0,
+   "first_message_s": 7.02,
+   "removed": 10,
+   "added": 64
+  },
+  {
+   "order": 19,
+   "template": "artist",
+   "error": false,
+   "fit_window": 1,
+   "radio_at_window": 0,
+   "fit_after": 1,
+   "radio_at_after": 0,
+   "window_from_radio": 0,
+   "handed_off_at": 11,
+   "followups": 0,
+   "first_message_s": 5.7,
+   "removed": 10,
+   "added": 11
+  }
+ ],
+ "null": [
+  {
+   "order": 1,
+   "removed": 0,
+   "added": 0,
+   "reseeded": false,
+   "error": false
+  },
+  {
+   "order": 5,
+   "removed": 0,
+   "added": 0,
+   "reseeded": false,
+   "error": false
+  }
+ ]
+}

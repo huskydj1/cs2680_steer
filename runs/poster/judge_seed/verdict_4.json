@@ -1,0 +1,107 @@
+{
+ "combination": 4,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[researched: search/fetch] No info found; likely cozy lo-fi, not clearly upbeat."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: search] Nothing found; light, brisk-seeming short track, weak guess."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[researched: search] Indie rock single with dark, tense feel; not upbeat-warm."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] Warm romantic retro pop, lively tempo, similar tender mood."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: Last.fm/album page] Rainy mid-tempo Ha Hyun Sang track, same or slower."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[researched: search] Nothing found; unplaced, no evidence of upbeat."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[researched: search] Nothing found; warm love lyrics, short, lively by title; weak yes."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[researched: Apple/Honey Pop] WRLD is subdued; Nebula soft, reflective."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: search] Nothing found; unplaced, no evidence of upbeat."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[researched: search] Nothing found; unplaced, no evidence of upbeat."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[researched: inmusicblog] Cheers has drums, upbeat guitar, energetic; lively and warm."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] Dreamy mellow indie pop, not more upbeat."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[researched: Honey Pop] Airy guitar intro, builds to livelier rock, still emotional."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: search] Nothing found; sweet title, 2:42; weak guess."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[researched: search] Nothing found; bright title; weak guess."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: search] Nothing found; summery title; weak guess."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[researched: Shazam] Netflix drama OST single; no evidence of upbeat."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: Last.fm/lyricsraag] Emotional band debut, melancholic lyrics."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[researched: thekmeal] Review calls it melancholic, orchestral build."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: review] Album mostly slow melancholic ballads; track unplaced."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+Searched "Crush 삐그덕 seesaw feat. IU single tracklist" and "seesaw IU instrumental tracklist": single is one-track digital release (kpopofficial, Soompi, Genie), Oct 21 2026; no B-sides.
+So no other track can be on the same album; all tracks in all sessions (Crush wonderego/Queen of Tears, Lee Mujin, IU, TAEYEON, Loco, etc.) are different albums. Anchor repeats in D (4 is anchor itself, 8, 12) do not fit.

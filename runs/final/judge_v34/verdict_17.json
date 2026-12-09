@@ -1,0 +1,390 @@
+{
+ "combination": 17,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Album is not Howl's Moving Castle Soundtrack (different album or compilation)."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Album is Howl's Moving Castle Soundtrack, same as anchor; different track."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Yiruma/other album, not Howl's Moving Castle Soundtrack; later ones are repeats."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   }
+  ],
+  "E": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Album differs from Howl's Moving Castle Soundtrack."
+   }
+  ]
+ }
+}

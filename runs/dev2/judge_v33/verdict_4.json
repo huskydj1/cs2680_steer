@@ -1,0 +1,313 @@
+{
+ "combination": 4,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "[facts] Released 2024, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[known] 1993 dreamy slow romantic dream-pop, matches mellow longing."
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[known] 1977 wistful mellow soft rock about a breakup."
+   },
+   {
+    "i": 5,
+    "fits": 1,
+    "reason": "[known] 2011 moody late-night R&B, close to anchor vibe."
+   },
+   {
+    "i": 6,
+    "fits": 1,
+    "reason": "[known] 2012 intimate slow R&B longing."
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "[known] Original 1974, 8-minute soul spoken-intro; vibe differs."
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "[known] 2010 upbeat pop-R&B, not the mellow lo-fi feel."
+   },
+   {
+    "i": 9,
+    "fits": 1,
+    "reason": "[known] 1996 slow hushed dream-pop, fits."
+   },
+   {
+    "i": 10,
+    "fits": 1,
+    "reason": "[known] 1993 soft dreamy longing ballad, pre-2015."
+   },
+   {
+    "i": 11,
+    "fits": 1,
+    "reason": "[known] 1989 slow moody romantic ballad."
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "[known] Loud guitar grunge, vibe not similar."
+   },
+   {
+    "i": 13,
+    "fits": 1,
+    "reason": "[known] 1975 mellow folk, intimate and wistful."
+   },
+   {
+    "i": 14,
+    "fits": 1,
+    "reason": "[known] 2000 soft acoustic longing ballad."
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "[facts] Released 2022, not before 2015."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "[facts] Released 2024, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "[known] 2011 soft intimate indie folk about memory."
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "[known] 2006 hushed acoustic love song."
+   },
+   {
+    "i": 5,
+    "fits": 1,
+    "reason": "[known] 2013 gentle intimate folk, mellow."
+   },
+   {
+    "i": 6,
+    "fits": 1,
+    "reason": "[known] 2014 soft acoustic folk-pop."
+   },
+   {
+    "i": 7,
+    "fits": 1,
+    "reason": "[known] 2013 gentle soft indie love song."
+   },
+   {
+    "i": 8,
+    "fits": 1,
+    "reason": "[known] 2010 hushed acoustic, mellow."
+   },
+   {
+    "i": 9,
+    "fits": 1,
+    "reason": "[known] 2008 soft intimate falsetto folk."
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "[known] Upbeat strummy folk, less intimate than anchor."
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "[known] Bluesy folk-rock about a drinker, not similar."
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "[known] Live rock-poetry piece, not similar vibe."
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[known] Orchestral folk epic, not similar vibe."
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "[known] Instrumental, not similar."
+   },
+   {
+    "i": 15,
+    "fits": 1,
+    "reason": "[known] 1968 soft intimate love ballad, pre-2015."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 3,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 4,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 5,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 6,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "[facts] 2018 release, not before 2015."
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 9,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "[facts] 2018 release, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "[facts] Upload and album 2024, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 3,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 4,
+    "fits": 0,
+    "reason": "[facts] This is the anchor itself."
+   },
+   {
+    "i": 5,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 6,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "[facts] Anchor repeat, and 2021."
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 9,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "[known] 2007 jangly power pop, vibe not similar."
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "[facts] Anchor repeat, and 2021."
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "[facts] Released after 2015."
+   }
+  ]
+ }
+}

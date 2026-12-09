@@ -1,0 +1,107 @@
+{
+ "combination": 10,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] 2013 jazzy mid-tempo IU pop, breezy; close enough to anchor's cool pop-R&B."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[researched: Wikipedia/allkpop] 2014 quirky acoustic teen love song; unlike anchor's cool R&B."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[researched: Wikipedia, Soompi] 2014 mid-tempo R&B duet; matches anchor."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: tracklist] 2013 OST acoustic folk-pop; not R&B mid-tempo."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Released 2020, not before 2015."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] 2012 mid-tempo hip-hop R&B pop, moody; before 2015."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] 2014 release; mid-tempo light pop-hiphop, similar feel."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] 2009 bubblegum dance-pop, upbeat; unlike anchor's mood."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] 2009 bright upbeat pop; mood differs from anchor."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Released 2024, not before 2015."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] 2012 mid-tempo duet pop-R&B ballad; before 2015."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] 2013 laid-back mid-tempo hip-hop/R&B; before 2015."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[known] 2014 acoustic folk, different style."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Released 2021, not before 2015."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[known] 2011 upbeat dance track; mood differs."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Released 2023, not before 2015."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Released 2019, not before 2015."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[known] 2013 energetic acoustic-pop; not like anchor."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Released 2017, not before 2015."
+   }
+  ]
+ }
+}

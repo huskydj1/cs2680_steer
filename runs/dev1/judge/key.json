@@ -1,0 +1,102 @@
+{
+ "1": {
+  "A": "steer",
+  "B": "reference",
+  "C": "native"
+ },
+ "2": {
+  "A": "steer",
+  "B": "reference",
+  "C": "native"
+ },
+ "3": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "4": {
+  "A": "steer",
+  "B": "reference",
+  "C": "native"
+ },
+ "5": {
+  "A": "native",
+  "B": "reference",
+  "C": "steer"
+ },
+ "6": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "7": {
+  "A": "reference",
+  "B": "steer",
+  "C": "native"
+ },
+ "8": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "9": {
+  "A": "steer",
+  "B": "native",
+  "C": "reference"
+ },
+ "10": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "11": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "12": {
+  "A": "reference",
+  "B": "native",
+  "C": "steer"
+ },
+ "13": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "14": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "15": {
+  "A": "reference",
+  "B": "steer",
+  "C": "native"
+ },
+ "16": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "17": {
+  "A": "reference",
+  "B": "native",
+  "C": "steer"
+ },
+ "18": {
+  "A": "native",
+  "B": "reference",
+  "C": "steer"
+ },
+ "19": {
+  "A": "native",
+  "B": "steer",
+  "C": "reference"
+ },
+ "20": {
+  "A": "steer",
+  "B": "reference",
+  "C": "native"
+ }
+}

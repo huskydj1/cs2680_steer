@@ -1,0 +1,22 @@
+{"combination": 1, "verdicts": {"A": [
+{"i":1,"fits":true,"reason":"V solo (feat. Peakboy)"},
+{"i":2,"fits":true,"reason":"V solo"},
+{"i":3,"fits":true,"reason":"V solo"},
+{"i":4,"fits":false,"reason":"BTS group track, V not credited individually"},
+{"i":5,"fits":false,"reason":"BTS group credit"},
+{"i":6,"fits":false,"reason":"BTS group credit"},
+{"i":7,"fits":false,"reason":"BTS group credit"},
+{"i":8,"fits":false,"reason":"BTS group credit"},
+{"i":9,"fits":false,"reason":"BTS group credit"},
+{"i":10,"fits":false,"reason":"BTS group credit"},
+{"i":11,"fits":false,"reason":"BTS group credit"},
+{"i":12,"fits":false,"reason":"PENTAGON, not V"},
+{"i":13,"fits":false,"reason":"BTS group credit"},
+{"i":14,"fits":false,"reason":"DaNTe', not V"},
+{"i":15,"fits":false,"reason":"In A Minute, not V"},
+{"i":16,"fits":false,"reason":"VICTON, not V"},
+{"i":17,"fits":false,"reason":"BTS group credit"},
+{"i":18,"fits":false,"reason":"TXT, not V"},
+{"i":19,"fits":false,"reason":"Stray Kids, not V"},
+{"i":20,"fits":false,"reason":"BTS group credit"}
+]}}

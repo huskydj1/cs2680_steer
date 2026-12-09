@@ -1,0 +1,82 @@
+{
+ "combination": 3,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Cover circulated 2014; slow, haunting mellow track, pre-2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Released 2026, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Released 2017, not before 2015."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Released 2023, not before 2015."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Released 2020, not before 2015."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Single released Nov 2014; slow piano ballad, mellow like anchor."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Released 2026, not before 2015."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Released Aug 2014; slow mellow ballad, pre-2015."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Released 2020, not before 2015."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Released 2021, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Released 2022, not before 2015."
+   }
+  ]
+ }
+}

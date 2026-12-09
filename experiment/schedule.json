@@ -1,0 +1,187 @@
+{
+ "rng_seed": 2680,
+ "goal_at_track": 3,
+ "tracks_scored": 15,
+ "runs": [
+  {
+   "order": 1,
+   "seed": "Taeyeon All About You Hotel del Luna OST",
+   "template": "language",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 2,
+   "seed": "Laufey From The Start",
+   "template": "language",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 3,
+   "seed": "Ha Hyun Sang Dawn",
+   "template": "upbeat",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 4,
+   "seed": "Keshi Like I Need U",
+   "template": "older",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 5,
+   "seed": "Kim Feel Someday The Boy Itaewon Class",
+   "template": "artist",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 6,
+   "seed": "Norah Jones Don't Know Why",
+   "template": "same_source",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 7,
+   "seed": "LE SSERAFIM Easy",
+   "template": "upbeat",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 8,
+   "seed": "Crush Beautiful Goblin OST",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 9,
+   "seed": "BTS Spring Day",
+   "template": "artist",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 10,
+   "seed": "Jannabi For Lovers Who Hesitate",
+   "template": "upbeat",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 11,
+   "seed": "Hikaru Utada First Love",
+   "template": "variety",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 12,
+   "seed": "Frank Ocean Pink White",
+   "template": "same_source",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 13,
+   "seed": "Joji Glimpse of Us",
+   "template": "older",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 14,
+   "seed": "Heize You Clouds Rain",
+   "template": "instrumental",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 15,
+   "seed": "IU Love wins all",
+   "template": "instrumental",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 16,
+   "seed": "Ailee I Will Go To You Like the First Snow",
+   "template": "language",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 17,
+   "seed": "Joe Hisaishi Summer",
+   "template": "variety",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 18,
+   "seed": "Sung Si Kyung Every Moment of You",
+   "template": "instrumental",
+   "side_order": [
+    "steer",
+    "native"
+   ]
+  },
+  {
+   "order": 19,
+   "seed": "Eclipse Sudden Shower Lovely Runner OST",
+   "template": "artist",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  },
+  {
+   "order": 20,
+   "seed": "MeloMance Love Maybe Business Proposal OST",
+   "template": "older",
+   "side_order": [
+    "native",
+    "steer"
+   ]
+  }
+ ]
+}

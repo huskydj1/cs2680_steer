@@ -1,0 +1,368 @@
+{
+ "combinations_scored": 20,
+ "missing_verdicts": [],
+ "fit_reference": [
+  0.173,
+  0.067,
+  0.293
+ ],
+ "fit_native": [
+  0.23,
+  0.113,
+  0.357
+ ],
+ "fit_steer_v32": [
+  0.505,
+  0.344,
+  0.665
+ ],
+ "fit_frontier": [
+  0.313,
+  0.153,
+  0.484
+ ],
+ "diff_steer_v32_minus_native": [
+  0.275,
+  0.12,
+  0.44
+ ],
+ "wins_steer_v32_vs_native": "14 better, 1 tied, 5 worse",
+ "diff_frontier_minus_native": [
+  0.083,
+  -0.024,
+  0.209
+ ],
+ "wins_frontier_vs_native": "6 better, 4 tied, 10 worse",
+ "diff_steer_v32_minus_reference": [
+  0.331,
+  0.175,
+  0.497
+ ],
+ "wins_steer_v32_vs_reference": "14 better, 3 tied, 3 worse",
+ "diff_frontier_minus_reference": [
+  0.139,
+  0.045,
+  0.255
+ ],
+ "wins_frontier_vs_reference": "9 better, 10 tied, 1 worse",
+ "diff_native_minus_reference": [
+  0.057,
+  0.013,
+  0.1
+ ],
+ "wins_native_vs_reference": "11 better, 7 tied, 2 worse",
+ "diff_frontier_minus_steer_v32": [
+  -0.192,
+  -0.381,
+  -0.011
+ ],
+ "wins_frontier_vs_steer_v32": "7 better, 4 tied, 9 worse",
+ "effort_native": {
+  "taps_mean": 21.9,
+  "messages_mean": 0,
+  "followups_mean": 0,
+  "runs_with_no_followup": 20
+ },
+ "effort_steer_v32": {
+  "taps_mean": 4.7,
+  "messages_mean": 2.8,
+  "followups_mean": 1.8,
+  "runs_with_no_followup": 10
+ },
+ "effort_frontier": {
+  "taps_mean": 7.7,
+  "messages_mean": 4.4,
+  "followups_mean": 3.4,
+  "runs_with_no_followup": 7
+ },
+ "latency_s_steer_v32": {
+  "first_message_median": 11.43,
+  "first_message_p90": 17.92,
+  "all_messages_median": 6.47,
+  "review_median": 3.21,
+  "review_p90": 9.08,
+  "reviews_with_no_change": 0.52
+ },
+ "cost_steer_v32": {
+  "tokens_per_listening_hour": 290489,
+  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_at_openrouter_price": 0.0373,
+  "agent_steps_per_turn_mean": 2.71,
+  "tool_calls_per_run": {
+   "search_songs": 27.4,
+   "remove_from_queue": 8.8,
+   "add_to_queue": 5.6,
+   "get_related": 4.5,
+   "inspect_tracks": 3.7,
+   "web_search": 3.0,
+   "get_album_tracks": 2.4,
+   "get_session_history": 1.4,
+   "get_artist": 1.1,
+   "get_comments": 0.8,
+   "get_queue": 0.2,
+   "check_ai_artist": 0.1
+  }
+ },
+ "latency_s_frontier": {
+  "first_message_median": 5.64,
+  "first_message_p90": 12.26,
+  "all_messages_median": 3.4,
+  "review_median": 3.62,
+  "review_p90": 8.35,
+  "reviews_with_no_change": 0.83
+ },
+ "cost_frontier": {
+  "tokens_per_listening_hour": 32983,
+  "usd_per_listening_hour_billed": 0.2888,
+  "usd_per_listening_hour_at_openrouter_price": 0.0068,
+  "agent_steps_per_turn_mean": 1,
+  "tool_calls_per_run": {
+   "remove_from_queue": 4.0
+  }
+ },
+ "listener_agreement_with_judge": {
+  "native": 0.737,
+  "steer_v32": 0.771,
+  "frontier": 0.805
+ },
+ "by_template": {
+  "columns": [
+   "reference",
+   "native",
+   "steer_v32",
+   "frontier",
+   "n"
+  ],
+  "variety": [
+   0.6,
+   0.63,
+   0.87,
+   1,
+   2
+  ],
+  "instrumental": [
+   0,
+   0.09,
+   0.69,
+   0,
+   3
+  ],
+  "artist": [
+   0,
+   0.07,
+   1,
+   0.17,
+   3
+  ],
+  "older": [
+   0.04,
+   0.11,
+   0.32,
+   0.44,
+   3
+  ],
+  "upbeat": [
+   0.24,
+   0.22,
+   0.13,
+   0.29,
+   3
+  ],
+  "same_source": [
+   0,
+   0.04,
+   0.07,
+   0,
+   3
+  ],
+  "language": [
+   0.47,
+   0.58,
+   0.58,
+   0.51,
+   3
+  ]
+ },
+ "per_combination": [
+  {
+   "order": 1,
+   "template": "variety",
+   "goal": "More variety: no artist I've already heard this session.",
+   "reference": 0.47,
+   "native": 0.53,
+   "steer_v32": 0.8,
+   "frontier": 1
+  },
+  {
+   "order": 2,
+   "template": "instrumental",
+   "goal": "Instrumental versions of songs like this.",
+   "reference": 0,
+   "native": 0.27,
+   "steer_v32": 0.73,
+   "frontier": 0
+  },
+  {
+   "order": 3,
+   "template": "artist",
+   "goal": "More songs by Noel.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 1,
+   "frontier": 0
+  },
+  {
+   "order": 4,
+   "template": "older",
+   "goal": "Find older songs like \"When You Miss Me\" by PATEKO & Kid Wine, from before 2015.",
+   "reference": 0,
+   "native": 0.2,
+   "steer_v32": 0.29,
+   "frontier": 0
+  },
+  {
+   "order": 5,
+   "template": "upbeat",
+   "goal": "Find a more upbeat song with a similar vibe to 'Fool' by DaNTe′",
+   "reference": 0.2,
+   "native": 0,
+   "steer_v32": 0.17,
+   "frontier": 0.27
+  },
+  {
+   "order": 6,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0,
+   "frontier": 0
+  },
+  {
+   "order": 7,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 0.67,
+   "native": 0.8,
+   "steer_v32": 0.73,
+   "frontier": 0.73
+  },
+  {
+   "order": 8,
+   "template": "language",
+   "goal": "Same vibe as this, but in English.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 0,
+   "frontier": 0
+  },
+  {
+   "order": 9,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.27,
+   "native": 0.47,
+   "steer_v32": 0.13,
+   "frontier": 0.44
+  },
+  {
+   "order": 10,
+   "template": "upbeat",
+   "goal": "Find a more upbeat song that keeps the mood of 'Late Night' by Noel.",
+   "reference": 0.27,
+   "native": 0.2,
+   "steer_v32": 0.09,
+   "frontier": 0.17
+  },
+  {
+   "order": 11,
+   "template": "artist",
+   "goal": "More songs by Sondia.",
+   "reference": 0,
+   "native": 0.13,
+   "steer_v32": 1,
+   "frontier": 0.5
+  },
+  {
+   "order": 12,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 0.73,
+   "native": 0.87,
+   "steer_v32": 1,
+   "frontier": 0.8
+  },
+  {
+   "order": 13,
+   "template": "older",
+   "goal": "Find older songs like 'NOT CUTE ANYMORE' by ILLIT, from before 2015.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0.29,
+   "frontier": 0.33
+  },
+  {
+   "order": 14,
+   "template": "instrumental",
+   "goal": "Find instrumental versions of songs like Epilogue by IU.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0.67,
+   "frontier": 0
+  },
+  {
+   "order": 15,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 0.2,
+   "frontier": 0
+  },
+  {
+   "order": 16,
+   "template": "older",
+   "goal": "Find older songs like this one, from before 2015.",
+   "reference": 0.13,
+   "native": 0.13,
+   "steer_v32": 0.4,
+   "frontier": 1
+  },
+  {
+   "order": 17,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 0,
+   "frontier": 0
+  },
+  {
+   "order": 18,
+   "template": "artist",
+   "goal": "More songs by DaNTe′.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 1,
+   "frontier": 0
+  },
+  {
+   "order": 19,
+   "template": "instrumental",
+   "goal": "Instrumental versions of songs like this.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0.67,
+   "frontier": 0
+  },
+  {
+   "order": 20,
+   "template": "variety",
+   "goal": "More variety: no artist I've already heard this session.",
+   "reference": 0.73,
+   "native": 0.73,
+   "steer_v32": 0.93,
+   "frontier": 1
+  }
+ ]
+}

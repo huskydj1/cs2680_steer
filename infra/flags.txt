@@ -1,0 +1,16 @@
+# The basic SGLang setup's launch flags for Assignment 4. Flags may span lines, and # starts a comment.
+# The course sets --model-path, --served-model-name, --host, --port and --api-key itself.
+--moe-runner-backend flashinfer_cutlass --attention-backend flashinfer --sampling-backend pytorch
+--mamba-ssm-dtype bfloat16 --reasoning-parser qwen3 --tool-call-parser qwen3_coder
+--enable-metrics --enable-cache-report
+--context-length 262144 --mem-fraction-static 0.90 --mamba-radix-cache-strategy extra_buffer
+# E2 alone: run requests whose history is already cached first
+--schedule-policy lpm
+# capacity: keep evicted history in host RAM (1.5x the device pools, ~10.6 GB pinned); ratio 2 cannot start (needs ~25 GB available)
+--enable-hierarchical-cache --hicache-ratio 1.5 --hicache-write-policy write_through
+# Tianyu fix 1a: no vision encoder
+--json-model-override-args '{"language_model_only": true}'
+# Tianyu fix 4: MTP speculative decoding (NEXTN), 3 draft steps, chain (topk 1), fp8 draft KV
+--speculative-algorithm NEXTN --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 --speculative-draft-kv-cache-dtype fp8_e4m3
+# MTP + prefill CUDA graph capture crashes in 0.5.20 (breakable graph assert): prefill graphs off
+--disable-prefill-cuda-graph

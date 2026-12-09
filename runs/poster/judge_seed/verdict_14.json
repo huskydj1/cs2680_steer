@@ -1,0 +1,107 @@
+{
+ "combination": 14,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Instrumental-style cover channel upload with no lyrics found; best evidence instrumental."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[facts] No lyrics found; best evidence suggests instrumental, searches couldn't confirm otherwise."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] Has vocals with lyrics; not instrumental."
+   }
+  ]
+ }
+}

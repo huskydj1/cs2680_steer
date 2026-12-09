@@ -1,0 +1,236 @@
+{
+ "combination": 9,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Unidentifiable track, cannot verify TAEYEON"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "Unidentifiable track, cannot verify TAEYEON"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Unidentifiable track, cannot verify TAEYEON"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Unidentifiable track, cannot verify TAEYEON"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "TAEYEON track"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Repeat of track 1, and not TAEYEON"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Repeat of earlier TAEYEON track in session"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Repeat of earlier TAEYEON track in session"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "TAEYEON track"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "Not by TAEYEON"
+   }
+  ]
+ }
+}

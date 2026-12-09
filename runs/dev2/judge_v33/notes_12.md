@@ -1,0 +1,1 @@
+No web lookups needed: request is same album (IGOR); packet facts list album per track and settle all verdicts. Frank Ocean Lost/Thinkin Bout You/Diary identified from own knowledge as non-IGOR. EARFQUAKE (t-E2gm0a_N0) listed as IGOR album; first play fits, repeat and anchor do not.

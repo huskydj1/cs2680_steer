@@ -1,0 +1,313 @@
+{
+ "combination": 4,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Released 2019, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Released 2019, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] 1993 dreamy slow romantic song, mellow and intimate like anchor."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] 1993 slow hushed dreamy ballad, soft intimate vibe."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[known] 2008 soft intimate indie folk, mellow."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] 2008 gentle intimate indie folk heartbreak song."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] 2004 soft lo-fi love song, intimate."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] 2005 but 6-minute orchestral banjo-driven song; not the soft intimate vibe."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Released 2017, not before 2015."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Released 2026, not before 2015."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[researched: Wikipedia] 2004 quiet acoustic folk, soft vocals, longing."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] Same recording as track 3, repeat in session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] 2001 original; mellow acoustic love song, soft vocals."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] 1996 slow dreamy mellow Mazzy Star song."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: Cargo Records] 2008 Orbison-style retro ballad, not similar vibe."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] 2011 mellow acoustic indie folk, intimate."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] 2006 soft acoustic intimate love song."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[known] 2013 gentle folk, soft vocals, mellow."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] Oct 2014 mellow indie folk, soft vocals."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] 2013 soft romantic indie folk, mellow."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] 2010 soft acoustic intimate folk, mellow."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] 2008 hushed intimate indie folk."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] 2011 mellow indie folk, wistful vocals."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[researched: Wikipedia] 2007 country-rock drinker song, not mellow intimate vibe."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[researched: PopMatters] Live Patti Smith rock-poet ballad, different vibe."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] 6-minute orchestral Sufjan song, different vibe."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Instrumental, no lyrics; unlike anchor's vocal love song."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] 1968 soft gentle acoustic love song."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Released 2026, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] This is the anchor track itself."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Anchor track repeated."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Released 2019, not before 2015."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[researched: PowerPopAholic] 2007 jangle power pop band; not similar vibe."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] Anchor track repeated."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Released after 2015, not before 2015."
+   }
+  ]
+ }
+}

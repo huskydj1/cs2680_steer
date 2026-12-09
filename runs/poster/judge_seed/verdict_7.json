@@ -1,0 +1,107 @@
+{
+ "combination": 7,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] Baby Kiy is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] eill is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] King Gnu is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] Aimer is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[known] 439*hz & AKARI is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] RADWIMPS is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] Sato is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] Aoi Teshima is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Fujii Kaze is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] LeeHi is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] seven oops is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Angela Aki is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] Masayoshi Yamazaki is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] rhianne is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] Kenshi Yonezu is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: web search found no cover info] Performer is Hinako, not Utada; song only is Utada's, so new artist."
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[known] Ken Hirai is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[known] Uru is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[known] Ichiko Aoba is new; not Utada, Mika Nakashima or earlier in session."
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[known] milet is new; not Utada, Mika Nakashima or earlier in session."
+   }
+  ]
+ }
+}

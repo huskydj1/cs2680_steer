@@ -1,0 +1,413 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] Samara Joy, English jazz vocal, gentle intimate ballad; close to Laufey vibe"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] English soft jazzy lo-fi pop, Luca minor, similar mood"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] beabadoobee & Laufey, English jazz-tinged dreamy pop"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web search] Minna Seo track, no lyrics found, no vocal listing; instrumental, not English vocals"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[known] Diana Panton English bossa-jazz vocal, from To Brazil With Love"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[researched: Soundcharts/web] Milena, Korean artist singing English pop/R&B/jazz, soft and intimate"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[researched: Wikipedia/MusicBrainz] Lisa Ono bossa nova English standard from Dream, vocal"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] grentperez, English mellow jazzy indie pop"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Norah Jones, English soft jazz-pop, gentle vibe"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] She & Him, English soft retro pop vocal; lyrics detection missed it"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] Billie Holiday English jazz ballad; slower, older, but intimate jazz vocal"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] English jazz-pop vocal mash-up, soft swing-bossa feel"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[researched: universalmusic.ca] Liana Flores single, English bossa-influenced, same artist and mood as anchor"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web search] jomm bossa track, no lyrics found; likely instrumental, not English vocals"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] Instrumental bossa cover of Brazilian song, no vocals or English"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[facts] English vocals, soft duet, gentle pop-jazz mood"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz-pop, near-identical vibe to the anchor session"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[researched: web search] Zak Azoury, nothing found; English vocals per facts, short gentle track, weak match"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[researched: allaboutjazz] Janet Seidel Trio, stripped-down vocal jazz, English standard, soft bossa lean"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[facts] English sweet soft vocal, short gentle folk-pop"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: universalmusic.ca] Liana Flores, English bossa-tinged, same artist"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English dreamy bossa-pop, same EP as anchor"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[researched: Cafe du Nord/KQED] Dani Offline, jazz/R&B bedroom soul, English, soft"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] Faye Webster, English slow mellow indie; looser fit but similar softness"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English, same EP and mood"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English, same EP and mood"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English soft acoustic dreamy folk-pop"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] Mei Semones, bossa/jazz-influenced indie, English lyrics"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] English vocals, Jason LaPierre soft bossa-pop"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz-pop, close vibe"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English swing-jazz standard, Matt Dusk; mellow vocal jazz, acceptable fit"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] aron! English soft cozy indie pop, gentle mood"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] Big-band swing duet, orchestral and brassy; different vibe from soft bossa-pop"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Liana Flores, English dreamy folk-pop"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz-pop, close vibe"
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[known] Bubl\u00e9 L-O-V-E, upbeat big-band swing crooner; vibe differs from soft bossa-pop"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[facts] Luca minor, English soft jazzy lo-fi pop"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[facts] jomm, English vocals, soft bossa-style love song"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[facts] English lyrics, gentle indie folk-pop; acceptable fit"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz standard, near-identical vibe"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: Shazam] Suss von Ahn, Swedish jazz vocalist covering English song, soft; lyrics detection missed"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] grentperez & Lyn Lapid, English soft jazzy indie pop"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] English jazz-pop vocal mash-up, soft"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[researched: Artlist/Apple] Anthony Lazaro, acoustic jazz-pop, English, laid back"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Dance remix of Olivia Dean, club production, different vibe"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English bossa lounge vocal cover, soft"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] English bossa lounge version, soft"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[researched: Shore Fire/Universal] Stella Cole sings As Time Goes By; vocal English jazz standard, soft"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Billie Holiday English jazz ballad; slower, older, intimate"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[researched: Apple/Soundcharts] Milena, English soft pop/R&B/jazz"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Lisa Ono English bossa vocal, Soul & Bossa"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz-pop, close vibe"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Luca minor English jazzy soft pop"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: SCMP] Karen Mok English jazz album, restrained vocal; slower, fits mood"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Laufey with orchestra, English jazz-pop, close vibe"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: Dork/Songsterr] Cafune acoustic, Sedona Schat vocals, laid-back English indie pop"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[known] Diana Panton English bossa-jazz vocal"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[researched: Artlist/Apple] Anthony Lazaro, English acoustic jazz-pop"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[known] Laufey, English, soft jazz standard"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[facts] English vocals, soft duet, gentle pop-jazz mood"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: Shazam] Suss von Ahn, Swedish jazz vocalist covering English song, soft"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[researched: web search] Soundtrack piece, no lyrics found; instrumental, not English vocals"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] grentperez & Lyn Lapid, English soft jazzy indie pop"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] English jazz-pop vocal mash-up, soft"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] Lyrics start in Portuguese; not English-language vocals"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[researched: Artlist/Apple] Anthony Lazaro, English acoustic jazz-pop"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Dance remix of Olivia Dean, club production, different vibe"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] English bossa lounge vocal cover, soft"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] English bossa lounge version, soft"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[researched: Shore Fire/Universal] Stella Cole vocal English jazz standard, soft"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Park Bird & Chevy, English soft acoustic pop"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Billie Holiday English jazz ballad; slower, older, intimate"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[researched: Apple/Soundcharts] Milena, English soft pop/R&B/jazz"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] Girl from Ipanema quartet, no lyrics found; instrumental or non-English, not English vocals"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Lisa Ono English bossa vocal"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[known] Laufey, English jazz-pop, close vibe"
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] La Vie En Rose, French song, no lyrics found; not English"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[facts] Luca minor English jazzy soft pop"
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[researched: SCMP] Karen Mok English jazz album, restrained vocal"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[facts] Laufey with orchestra, English jazz-pop, close vibe"
+   }
+  ]
+ }
+}

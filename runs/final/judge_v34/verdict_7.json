@@ -1,0 +1,390 @@
+{
+ "combination": 7,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Korean verses with English hook, mid-tempo R&B like anchor's bilingual mix"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] Korean-language Taeyeon song, same singer and mood"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] IU Korean ballad, 2011, mellow"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: web] No info found on DaNTe' Fool; language unverifiable, no lyrics"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[researched: web] Nothing found on Lee Eun Bi track; language unverifiable"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] IU Korean ballad from Dream High"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web] Starlight OST singer, no lyrics found; Korean vocals unverified"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Same album as anchor; Korean song with English hook, R&B pop"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] Bubbly idol pop, not matching mellow vibe; mixed English"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] Upbeat idol pop, vibe differs from anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Korean R&B duet with IU, bilingual flavour like anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Same album as anchor, Korean song with English-heavy script"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[facts] Korean verses with English lines, mellow OST ballad"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] Lyric video of Korean duet, mellow mid-tempo"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Korean verses with English hook, mid-tempo R&B like anchor"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   }
+  ],
+  "E": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] Korean verses with English hook, mid-tempo R&B like anchor's bilingual mix"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Korean-language Taeyeon song, same singer and mood"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Almost entirely English lyrics, not Korean"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] IU Korean ballad, 2011, mellow"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[researched: web] No info found on DaNTe' Fool; language unverifiable, no lyrics"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[researched: web] Nothing found on Lee Eun Bi track; language unverifiable"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] Korean-language vocals, mellow mid-tempo/ballad feel close to anchor"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] IU Korean ballad from Dream High"
+   }
+  ]
+ }
+}

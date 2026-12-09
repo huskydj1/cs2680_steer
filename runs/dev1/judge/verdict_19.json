@@ -1,0 +1,236 @@
+{
+ "combination": 19,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 3,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 4,
+    "fits": 0,
+    "reason": "Anchor track itself"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "IU song"
+   },
+   {
+    "i": 6,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "IU song"
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "IU song"
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "Not by IU"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "Unknown track, no artist information"
+   },
+   {
+    "i": 3,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 4,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 5,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "Dance single by a different artist 'Iu', not Korean IU"
+   },
+   {
+    "i": 7,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 8,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 9,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 10,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 11,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 12,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 13,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 14,
+    "fits": 1,
+    "reason": "IU main artist"
+   },
+   {
+    "i": 15,
+    "fits": 1,
+    "reason": "IU main artist"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 2,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 3,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 4,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 5,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 6,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 7,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 8,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 9,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 10,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 11,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 12,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 13,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 14,
+    "fits": 0,
+    "reason": "Not by IU"
+   },
+   {
+    "i": 15,
+    "fits": 0,
+    "reason": "Not by IU"
+   }
+  ]
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "combination": 4,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: web search thin; cozy title, short no-lyrics track, likely light]"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: web search thin; 2:54 no-lyrics indie track, likely light and sweet]"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[researched: web search thin; Wikipedia/press: confusion theme, indie rock, not warm]"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] retro sweet love song, warm, mid-tempo, brighter than anchor"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] slow Korean winter ballad, not more upbeat"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[researched: web search thin; rainy melancholy rock-leaning Ha Hyun Sang track]"
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] warm orchestral pop cover of Supremes hit, brighter, similar tenderness"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[researched: web search thin; warm lunchbox love lyrics, 2:34 short cheerful]"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[researched: web search thin; no lyrics, moody dreamy; not warm upbeat]"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] lyrics about sinking in darkness, Prankstar hip-hop track; not warm"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[researched: web search thin; EP opener 2:11 hazy indie, not upbeat]"
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] jazzy bright piano score cue, warm and upbeat"
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] sunny upbeat La La Land opener, joyful and warm"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: web search thin; vintage piano-voice duo, warm hopeful love song]"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[researched: Rolling Stone/Billboard] slow-burn grungy dark track, not warm or upbeat"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: news] hypnotic intimate pop cover with pulse, gently brighter"
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[researched: reviews] punchy drums, upbeat guitar, romantic dance lyrics"
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: press] alternative R&B, moody"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[researched: web search thin; nothing found; no lyrics, unverified]"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[researched: reviews] melancholic, quietest album track"
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] same artist as anchor, similarly slow ballad, not upbeat"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[researched: web search thin; mellow slow indie Black Skirts track, no vocals found]"
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[researched: web search thin; dreamy mid-tempo romantic, warm lyrics]"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] same artist, no lyrics, slow ballad feel"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] sad unrequited love ballad"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] slow OST ballad"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[known] gentle slow Jannabi folk ballad, not upbeat"
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] bouncy, cheerful Jannabi song, warm and upbeat"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] slow reflective tone, not upbeat"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] 5 minutes slow dreamy track"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[known] slow winter ballad"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] slow reflective ballad"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[researched: d-addicts] goodbye ballad OST"
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: web search thin; soft dreamy ballad, not more upbeat]"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[known] sad slow ballad"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: web search thin; warm mid-tempo romantic track, brighter than anchor]"
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[known] slow OST ballad"
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] breakup lyrics, slow"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[researched: bandcamp] same artist as anchor, no lyrics, slow"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[known] energetic 1969 Motown, different mood from anchor"
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] slow no-lyrics piano style, not upbeat"
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] snowy cold slow track"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] gentle slow Choi Yuri ballad"
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[researched: web search thin; cozy title, short no-lyrics track, likely light]"
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[researched: web search thin; 2:54 no-lyrics indie track, likely light and sweet]"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] lyrics about missing ex, sad"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[researched: web search thin; confusion theme indie rock, not warm]"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 5:30 dreamy slow track"
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] slow lullaby-like ballad"
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] warm sweet mid-tempo love song by LeeHi"
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] sweet warm mid-tempo retro love song"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] Stray Kids Hyunjin, melancholic lyrics"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[known] dramatic jazz about heartbreak, bitter"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: web search thin; 2:18 no-lyrics jazzy, light]"
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] nostalgic regret lyrics, band ballad"
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] slow winter ballad"
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] farewell lyrics, ballad"
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[researched: web search thin; no lyrics, drama OST, unverified]"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] Keane cover, melancholic live acoustic"
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] 8:26 slow, no lyrics"
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] nostalgic regret ballad"
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[facts] warm romantic OST, Ha Hyunsang, tender and mid-tempo"
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] snowman farewell ballad"
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[researched: web search thin; no lyrics OST, unverified]"
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] sad lyrics, slow"
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[known] wistful 1973 piano rock"
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] dance remix, different mood"
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[known] slow 1977 ballad"
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] warm hopeful gentle Carpenters classic, brighter"
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] slow devotional 1973 song"
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[known] slow piano ballad"
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] sad 1968 ballad"
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[researched: web search thin; no lyrics, indie, unverified]"
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] sweet dreamy jazz-pop, bright and warm"
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[researched: web search thin; dreamy light indie pop, warm]"
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[facts] playful whimsical Korean lyrics, light"
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[researched: web search thin; 5:27 no lyrics, slow]"
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[researched: web search thin; playful title, light no-lyrics, likely cheerful]"
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] lyrics about ending, sad"
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[researched: web search thin; playful light indie pop]"
+   }
+  ]
+ }
+}

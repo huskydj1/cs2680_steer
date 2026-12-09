@@ -1,0 +1,1 @@
+No web research needed: request is artist-based and packet facts give the credited artist for every track. Vaundy is credited on A3, A5, A15 only. Other tracks are by other named artists (Fujii Kaze track 9 included). 0 tracks researched.

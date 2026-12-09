@@ -1,0 +1,313 @@
+{
+ "combination": 13,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B interlude, before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2017 release, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2018 release, not before 2015."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] 2011 moody R&B, male falsetto vocals, before 2015."
+   },
+   {
+    "i": 5,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B, similar to Mac Ayres vibe."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Original 1988 smooth R&B slow jam."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[known] 1995 neo-soul slow jam, similar smooth vibe."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] 1995 smooth neo-soul R&B."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[known] 2000 hip-hop collab, funky, not similar mellow vibe."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] 1995 smooth R&B group ballad."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] 1999 smooth neo-soul ballad, before 2015."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] 2001 R&B slow jam."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] 2004 R&B mid-tempo, smooth, before 2015."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[researched: Wikipedia] Album released June 2015, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B, similar to Mac Ayres vibe."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B, close vibe."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[known] 2012 groovy alt-R&B, before 2015."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B interlude."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] 2014 alt-R&B, smooth, before 2015."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[known] 2012 mellow R&B, similar to Mac Ayres vibe."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[researched: Wikipedia] Single Feb 2015, album 2015."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[known] 2003 R&B interlude, smooth."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] 2003 soulful R&B ballad."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] 1991 new jack swing R&B slow jam."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[known] 2001 smooth R&B ballad."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[known] 1974 long spoken-intro live-style soul, different vibe."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] 1980 soulful slow jam."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] 1998 smooth R&B ballad."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] 1989 smooth R&B ballad."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2020 release."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[known] 2010 French-language indie piano, not similar R&B vibe."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] 2018 release."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] Upload 2025, slowed cover edit."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 2016 release."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] 2018 release."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] 2022 release."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] 2020 release."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2020 release."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2018 release."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] Anchor track itself."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 2019 release."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] Anchor repeat."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 2017 release."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] Anchor repeat."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] 2021 release."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] 1-hour compilation mix, not a song."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: Wikipedia] Original 1998 smooth R&B single."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] 2005 R&B, smooth soulful, before 2015."
+   }
+  ]
+ }
+}

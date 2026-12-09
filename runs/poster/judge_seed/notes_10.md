@@ -1,0 +1,1 @@
+Researched To. X (Wikipedia, reviews): R&B pop, 97 BPM, restrained medium tempo. Some by Soyou/Junggigo: medium-tempo R&B duet 2014. AKMU 200%: acoustic quirky pop. Others judged from year facts and knowledge.

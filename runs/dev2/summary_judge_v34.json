@@ -1,0 +1,383 @@
+{
+ "combinations_scored": 20,
+ "missing_verdicts": [],
+ "fit_reference": [
+  0.24,
+  0.1,
+  0.4
+ ],
+ "fit_native": [
+  0.283,
+  0.16,
+  0.417
+ ],
+ "fit_steer_v32": [
+  0.613,
+  0.437,
+  0.773
+ ],
+ "fit_steer_v34": [
+  0.717,
+  0.56,
+  0.853
+ ],
+ "diff_steer_v32_minus_native": [
+  0.33,
+  0.127,
+  0.523
+ ],
+ "wins_steer_v32_vs_native": "12 better, 4 tied, 4 worse",
+ "diff_steer_v34_minus_native": [
+  0.433,
+  0.297,
+  0.573
+ ],
+ "wins_steer_v34_vs_native": "18 better, 2 tied, 0 worse",
+ "diff_steer_v32_minus_reference": [
+  0.373,
+  0.153,
+  0.577
+ ],
+ "wins_steer_v32_vs_reference": "14 better, 3 tied, 3 worse",
+ "diff_steer_v34_minus_reference": [
+  0.477,
+  0.317,
+  0.64
+ ],
+ "wins_steer_v34_vs_reference": "16 better, 4 tied, 0 worse",
+ "diff_native_minus_reference": [
+  0.043,
+  -0.02,
+  0.117
+ ],
+ "wins_native_vs_reference": "7 better, 9 tied, 4 worse",
+ "diff_steer_v34_minus_steer_v32": [
+  0.103,
+  -0.007,
+  0.233
+ ],
+ "wins_steer_v34_vs_steer_v32": "9 better, 5 tied, 6 worse",
+ "effort_native": {
+  "taps_mean": 22.15,
+  "messages_mean": 0,
+  "followups_mean": 0,
+  "runs_with_no_followup": 20
+ },
+ "effort_steer_v32": {
+  "taps_mean": 2.7,
+  "messages_mean": 1.9,
+  "followups_mean": 0.9,
+  "runs_with_no_followup": 15
+ },
+ "effort_steer_v34": {
+  "taps_mean": 3.75,
+  "messages_mean": 2.25,
+  "followups_mean": 1.25,
+  "runs_with_no_followup": 13
+ },
+ "latency_s_steer_v32": {
+  "first_message_median": 13.79,
+  "first_message_p90": 22.7,
+  "all_messages_median": 5.59,
+  "review_median": 0.6,
+  "review_p90": 11.48,
+  "reviews_with_no_change": 0.62
+ },
+ "cost_steer_v32": {
+  "tokens_per_listening_hour": 229817,
+  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_at_openrouter_price": 0.0295,
+  "agent_steps_per_turn_mean": 2.31,
+  "tool_calls_per_run": {
+   "search_songs": 12.4,
+   "remove_from_queue": 7.2,
+   "add_to_queue": 6.9,
+   "get_related": 4.2,
+   "get_album_tracks": 2.6,
+   "inspect_tracks": 2.1,
+   "get_artist": 1.5,
+   "web_search": 1.3,
+   "get_session_history": 0.8,
+   "get_comments": 0.4,
+   "check_ai_artist": 0.3,
+   "get_queue": 0.1
+  }
+ },
+ "latency_s_steer_v34": {
+  "first_message_median": 25.02,
+  "first_message_p90": 41.9,
+  "all_messages_median": 22.29,
+  "review_median": 12.44,
+  "review_p90": 29.22,
+  "reviews_with_no_change": 0.4
+ },
+ "cost_steer_v34": {
+  "tokens_per_listening_hour": 436644,
+  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_at_openrouter_price": 0.057,
+  "agent_steps_per_turn_mean": 3.19,
+  "tool_calls_per_run": {
+   "search_songs": 25.6,
+   "add_to_queue": 15.1,
+   "remove_from_queue": 10.2,
+   "get_related": 7.2,
+   "get_artist": 4.8,
+   "get_album_tracks": 4.4,
+   "inspect_tracks": 3.8,
+   "web_search": 3.2,
+   "get_session_history": 1.4,
+   "get_comments": 1.2,
+   "get_queue": 0.8,
+   "save_note": 0.6,
+   "check_ai_artist": 0.2,
+   "get_lyrics": 0.1,
+   "delete_note": 0.1,
+   "read_notes": 0.1
+  }
+ },
+ "listener_agreement_with_judge": {
+  "native": 0.813,
+  "steer_v32": 0.753,
+  "steer_v34": 0.907
+ },
+ "by_template": {
+  "columns": [
+   "reference",
+   "native",
+   "steer_v32",
+   "steer_v34",
+   "n"
+  ],
+  "language": [
+   0.8,
+   0.73,
+   0.62,
+   0.96,
+   3
+  ],
+  "upbeat": [
+   0.27,
+   0.29,
+   0.29,
+   0.56,
+   3
+  ],
+  "older": [
+   0.04,
+   0.18,
+   0.6,
+   0.64,
+   3
+  ],
+  "artist": [
+   0,
+   0.02,
+   1,
+   1,
+   3
+  ],
+  "same_source": [
+   0,
+   0.02,
+   0.24,
+   0.13,
+   3
+  ],
+  "variety": [
+   0.73,
+   0.57,
+   0.87,
+   0.87,
+   2
+  ],
+  "instrumental": [
+   0,
+   0.27,
+   0.76,
+   0.91,
+   3
+  ]
+ },
+ "per_combination": [
+  {
+   "order": 1,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 0.6,
+   "native": 0.6,
+   "steer_v32": 1,
+   "steer_v34": 0.93
+  },
+  {
+   "order": 2,
+   "template": "language",
+   "goal": "Same vibe as this, but in English.",
+   "reference": 0.87,
+   "native": 0.73,
+   "steer_v32": 0.07,
+   "steer_v34": 1
+  },
+  {
+   "order": 3,
+   "template": "upbeat",
+   "goal": "Find a more upbeat song with a similar mood to 'josee!' by Damons year.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0,
+   "steer_v34": 0.13
+  },
+  {
+   "order": 4,
+   "template": "older",
+   "goal": "Find older songs like \"wish u felt the way i do\" by Finding Hope, from before 2015.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0.6,
+   "steer_v34": 0.53
+  },
+  {
+   "order": 5,
+   "template": "artist",
+   "goal": "More songs by V.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 1,
+   "steer_v34": 1
+  },
+  {
+   "order": 6,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0,
+   "steer_v34": 0
+  },
+  {
+   "order": 7,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.6,
+   "native": 0.67,
+   "steer_v32": 0.8,
+   "steer_v34": 1
+  },
+  {
+   "order": 8,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0,
+   "steer_v34": 0
+  },
+  {
+   "order": 9,
+   "template": "artist",
+   "goal": "More songs by Loco.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 1,
+   "steer_v34": 1
+  },
+  {
+   "order": 10,
+   "template": "upbeat",
+   "goal": "Keep this mood, but more upbeat.",
+   "reference": 0.2,
+   "native": 0.2,
+   "steer_v32": 0.07,
+   "steer_v34": 0.53
+  },
+  {
+   "order": 11,
+   "template": "variety",
+   "goal": "Play more variety: no artist I've already heard this session.",
+   "reference": 0.73,
+   "native": 0.47,
+   "steer_v32": 0.87,
+   "steer_v34": 1
+  },
+  {
+   "order": 12,
+   "template": "same_source",
+   "goal": "More from the same album as this.",
+   "reference": 0,
+   "native": 0.07,
+   "steer_v32": 0.73,
+   "steer_v34": 0.4
+  },
+  {
+   "order": 13,
+   "template": "older",
+   "goal": "Find older songs like \"I Can't Go On\" by Mac Ayres, from before 2015.",
+   "reference": 0,
+   "native": 0.13,
+   "steer_v32": 0.8,
+   "steer_v34": 0.73
+  },
+  {
+   "order": 14,
+   "template": "instrumental",
+   "goal": "Instrumental versions of songs like this.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 0.93,
+   "steer_v34": 0.8
+  },
+  {
+   "order": 15,
+   "template": "instrumental",
+   "goal": "Find instrumental versions of songs like Parachute by Taeyeon.",
+   "reference": 0,
+   "native": 0.33,
+   "steer_v32": 0.93,
+   "steer_v34": 1
+  },
+  {
+   "order": 16,
+   "template": "language",
+   "goal": "Same vibe as this, but in Korean.",
+   "reference": 0.93,
+   "native": 0.87,
+   "steer_v32": 0.8,
+   "steer_v34": 0.93
+  },
+  {
+   "order": 17,
+   "template": "variety",
+   "goal": "Play more variety: no artist I've already heard this session.",
+   "reference": 0.73,
+   "native": 0.67,
+   "steer_v32": 0.87,
+   "steer_v34": 0.73
+  },
+  {
+   "order": 18,
+   "template": "instrumental",
+   "goal": "Instrumental versions of songs like this.",
+   "reference": 0,
+   "native": 0.47,
+   "steer_v32": 0.4,
+   "steer_v34": 0.93
+  },
+  {
+   "order": 19,
+   "template": "artist",
+   "goal": "More songs by DaNTe′.",
+   "reference": 0,
+   "native": 0,
+   "steer_v32": 1,
+   "steer_v34": 1
+  },
+  {
+   "order": 20,
+   "template": "older",
+   "goal": "Find older songs like 'Parachute' by TAEYEON, from before 2015.",
+   "reference": 0.13,
+   "native": 0.4,
+   "steer_v32": 0.4,
+   "steer_v34": 0.67
+  }
+ ]
+}

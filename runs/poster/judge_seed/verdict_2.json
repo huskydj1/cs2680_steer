@@ -1,0 +1,107 @@
+{
+ "combination": 2,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[researched: web] Jazz cover, no English vocals confirmed; packet shows no lyrics."
+   },
+   {
+    "i": 2,
+    "fits": true,
+    "reason": "[researched: Billboard PH] Mellow dreamy English indie pop; similar soft feel."
+   },
+   {
+    "i": 3,
+    "fits": true,
+    "reason": "[facts] English lyrics; jazzy standard mash-up, similar feel."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[researched: Artlist] Jazz-pop acoustic artist; English lyrics."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[researched: web] Remix of Olivia Dean; no evidence of soft jazzy vibe."
+   },
+   {
+    "i": 6,
+    "fits": true,
+    "reason": "[facts] English lyrics, bossa lounge version, similar mellow vibe."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[facts] English lyrics, bossa version, mellow vibe."
+   },
+   {
+    "i": 8,
+    "fits": true,
+    "reason": "[researched: retailer] Stella Cole vocal jazz trio standard in English."
+   },
+   {
+    "i": 9,
+    "fits": true,
+    "reason": "[known] Billie Holiday English jazz vocal ballad; soft, jazzy."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[researched: Qobuz] Milena jazz-inflected bedroom pop, English lyrics."
+   },
+   {
+    "i": 11,
+    "fits": true,
+    "reason": "[facts] English lyrics; Lisa Ono bossa version, similar feel."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] Laufey English jazz pop, same vibe as the previous tracks."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[facts] English lyrics; jazz standards series, mellow."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[facts] English lyrics; Karen Mok jazz standard."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] Laufey English orchestral jazz pop ballad."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[researched: Songsterr] Mellow acoustic session of English-language cafune song."
+   },
+   {
+    "i": 17,
+    "fits": true,
+    "reason": "[facts] English lyrics; Diana Panton bossa jazz."
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[facts] English lyrics; Lazaro acoustic jazz-pop."
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[known] Laufey English jazz cover, soft."
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[researched: AllAboutJazz] LaPierre jazz singer; English lyrics, soft ballad."
+   }
+  ]
+ }
+}

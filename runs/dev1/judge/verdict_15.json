@@ -1,0 +1,53 @@
+{"combination": 15, "verdicts": {
+"A": [
+{"i":1,"fits":false,"reason":"Vocal song, not instrumental"},
+{"i":2,"fits":false,"reason":"Vocal version"},
+{"i":3,"fits":false,"reason":"Vocal song"},
+{"i":4,"fits":false,"reason":"Vocal song"},
+{"i":5,"fits":false,"reason":"Vocal song"},
+{"i":6,"fits":false,"reason":"Vocal song"},
+{"i":7,"fits":false,"reason":"Vocal song"},
+{"i":8,"fits":false,"reason":"Vocal song"},
+{"i":9,"fits":false,"reason":"Vocal song"},
+{"i":10,"fits":true,"reason":"No vocals found; soft ballad-style instrumental"},
+{"i":11,"fits":false,"reason":"Vocal song"},
+{"i":12,"fits":false,"reason":"Vocal song"},
+{"i":13,"fits":false,"reason":"Vocal song"},
+{"i":14,"fits":false,"reason":"Vocal song"},
+{"i":15,"fits":true,"reason":"Instrumental OST track, no lyrics, gentle mood"}
+],
+"B": [
+{"i":1,"fits":true,"reason":"Instrumental of drama OST ballad"},
+{"i":2,"fits":true,"reason":"Instrumental version, ballad"},
+{"i":3,"fits":true,"reason":"Instrumental drama OST piece"},
+{"i":4,"fits":true,"reason":"Piano instrumental drama OST"},
+{"i":5,"fits":true,"reason":"Instrumental OST version"},
+{"i":6,"fits":true,"reason":"Instrumental OST track"},
+{"i":7,"fits":true,"reason":"Instrumental OST version"},
+{"i":8,"fits":true,"reason":"Instrumental OST version"},
+{"i":9,"fits":true,"reason":"Instrumental version"},
+{"i":10,"fits":true,"reason":"Instrumental OST version"},
+{"i":11,"fits":true,"reason":"Labelled instrumental version"},
+{"i":12,"fits":true,"reason":"Piano instrumental of drama OST song"},
+{"i":13,"fits":true,"reason":"Instrumental version"},
+{"i":14,"fits":true,"reason":"Instrumental of the anchor song itself"},
+{"i":15,"fits":true,"reason":"Labelled instrumental of OST ballad"}
+],
+"C": [
+{"i":1,"fits":false,"reason":"Vocal song"},
+{"i":2,"fits":false,"reason":"Vocal song, repeat"},
+{"i":3,"fits":false,"reason":"Vocal song"},
+{"i":4,"fits":true,"reason":"Instrumental of the anchor song"},
+{"i":5,"fits":true,"reason":"Instrumental OST ballad version"},
+{"i":6,"fits":false,"reason":"Game score, not a similar ballad version"},
+{"i":7,"fits":true,"reason":"Short instrumental Korean drama OST piece"},
+{"i":8,"fits":true,"reason":"Labelled instrumental of Taeyeon ballad"},
+{"i":9,"fits":true,"reason":"Instrumental Korean drama OST piece"},
+{"i":10,"fits":true,"reason":"Instrumental piece, calm mood"},
+{"i":11,"fits":true,"reason":"Labelled instrumental of OST ballad"},
+{"i":12,"fits":true,"reason":"Instrumental of OST ballad"},
+{"i":13,"fits":true,"reason":"Instrumental drama OST track"},
+{"i":14,"fits":true,"reason":"Instrumental drama OST piece"},
+{"i":15,"fits":false,"reason":"Japanese film score, different style, not a song version"}
+]
+}}

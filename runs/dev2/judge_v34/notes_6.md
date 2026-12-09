@@ -1,0 +1,1 @@
+No web lookups needed: request is same album as anchor (album 'La Vie en Rose', Arpi Alto, single, 2021). Packet facts list a different album for every track in sessions A-D; only D4/D8/D12 carry the anchor album and are the anchor itself repeated. Arpi Alto releases each song as its own single-album, so no sibling tracks exist in the packet.

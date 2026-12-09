@@ -1,0 +1,1 @@
+Palette tracklist (Wikipedia/Amazon/MusicBrainz): Dlwlrma, Palette, Ending Scene, Can't Love You Anymore, Jam Jam, Black Out, Full Stop, Through the Night, Love Alone, Dear Name. No session track is from it; all albums given differ.

@@ -1,0 +1,413 @@
+{
+ "combination": 3,
+ "verdicts": {
+  "A": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] 2026 release, not before 2015."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2026 release, not before 2015."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2023 release, not before 2015."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] 2024 release, not before 2015; not alt-R&B/folk."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 2024 release, not before 2015."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 2024 Cantonese rap, not before 2015."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] 2024 release and repeat of earlier track."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 2022 release, not before 2015."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 2017 emo rap, after 2015."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] 2024 release and repeat track."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] 2023 release, not before 2015."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] 2026 upload, after 2015."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] 2024 release and repeat track."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] 2024 release, not before 2015."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] 2024 release, not before 2015."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[researched: facts] 2011 but dance/EDM, unlike mellow alt-R&B anchor."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] 2026 mashup, after 2015, EDM."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] 2016 release, after 2015."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] 2015 release is not before 2015; EDM."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] 2024 release and repeat track."
+   }
+  ],
+  "B": [
+   {
+    "i": 1,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2020 release."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] 2020 release."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 2022 release."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] 2025 release."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] 2022 acoustic version, original 2016."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[researched: Stereofox/Gigwise] Ásgeir's folk-electronic cover dates to about 2014; mellow indie-folk fits."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] 2022 release."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] 2019 release, after 2015."
+   }
+  ],
+  "C": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[researched: Stereofox 2014] Ásgeir's 2014 mellow indie-folk cover fits the soft alt-folk vibe."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[facts] 2026 release."
+   },
+   {
+    "i": 4,
+    "fits": true,
+    "reason": "[known] 2014 soulful R&B-pop ballad by Sam Smith; mellow, fits."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 2024 release."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 2021 release."
+   },
+   {
+    "i": 7,
+    "fits": true,
+    "reason": "[researched: MusicBrainz/Saddle Creek] Recorded and released 2014 as Buck and Anne; hushed indie folk."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 2023 release."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 2022 release."
+   },
+   {
+    "i": 10,
+    "fits": true,
+    "reason": "[known] 2007 Cinematic Orchestra, mellow neo-soul/jazz vocal piece."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[researched: AllMusic] Vintage jazz standard from 1995 session; not alt-R&B/folk vibe, 1:08 snippet."
+   },
+   {
+    "i": 12,
+    "fits": true,
+    "reason": "[known] 2007 Patrick Watson vocal, intimate and mellow."
+   },
+   {
+    "i": 13,
+    "fits": true,
+    "reason": "[known] Labi Siffre's 1972 acoustic soul-folk song, mellow; re-upload year 2015."
+   },
+   {
+    "i": 14,
+    "fits": true,
+    "reason": "[known] Labrinth's 2014 soulful R&B ballad, fits."
+   },
+   {
+    "i": 15,
+    "fits": true,
+    "reason": "[known] 2002 mellow piano ballad, before 2015, gentle mood."
+   },
+   {
+    "i": 16,
+    "fits": true,
+    "reason": "[known] 2007 Cinematic Orchestra, mellow neo-soul/trip-hop vocal."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[known] 2010 baroque theatrical art-pop, too dramatic versus soft alt-R&B/folk."
+   },
+   {
+    "i": 18,
+    "fits": true,
+    "reason": "[researched: Apple Music] 2013 indie-folk, soft intimate vocal; before 2015."
+   },
+   {
+    "i": 19,
+    "fits": true,
+    "reason": "[known] 2010 Patrick Watson, soft indie-folk, fits."
+   },
+   {
+    "i": 20,
+    "fits": true,
+    "reason": "[known] 2011 Bon Iver indie-folk, falsetto, mellow."
+   }
+  ],
+  "D": [
+   {
+    "i": 1,
+    "fits": true,
+    "reason": "[known] 2012 Frank Ocean alt-R&B, falsetto, closest match to anchor."
+   },
+   {
+    "i": 2,
+    "fits": false,
+    "reason": "[known] 1990 Malian desert blues; not alt-R&B/neo-soul."
+   },
+   {
+    "i": 3,
+    "fits": false,
+    "reason": "[known] 1994 Senegalese mbalax/Afro-pop, different genre."
+   },
+   {
+    "i": 4,
+    "fits": false,
+    "reason": "[facts] 1992 mbalax, different genre."
+   },
+   {
+    "i": 5,
+    "fits": false,
+    "reason": "[facts] 1994 mbalax/Afro-pop, different genre."
+   },
+   {
+    "i": 6,
+    "fits": false,
+    "reason": "[facts] 1994 West African pop, different genre."
+   },
+   {
+    "i": 7,
+    "fits": false,
+    "reason": "[facts] 1991 mbalax, different genre."
+   },
+   {
+    "i": 8,
+    "fits": false,
+    "reason": "[facts] 1997 mbalax, different genre."
+   },
+   {
+    "i": 9,
+    "fits": false,
+    "reason": "[facts] 1996 Senegalese pop, different genre."
+   },
+   {
+    "i": 10,
+    "fits": false,
+    "reason": "[known] 1994 Youssou N'Dour Afro-pop dance track, not alt-R&B."
+   },
+   {
+    "i": 11,
+    "fits": false,
+    "reason": "[facts] 2026 release, after 2015; also same-artist track."
+   },
+   {
+    "i": 12,
+    "fits": false,
+    "reason": "[facts] 2017 release, after 2015."
+   },
+   {
+    "i": 13,
+    "fits": false,
+    "reason": "[facts] 1988 mbalax, different genre."
+   },
+   {
+    "i": 14,
+    "fits": false,
+    "reason": "[facts] 2003 Senegalese mbalax live, different genre."
+   },
+   {
+    "i": 15,
+    "fits": false,
+    "reason": "[facts] 2012 mbalax, different genre."
+   },
+   {
+    "i": 16,
+    "fits": false,
+    "reason": "[known] Ismael Lo African folk-pop; different genre from alt-R&B."
+   },
+   {
+    "i": 17,
+    "fits": false,
+    "reason": "[known] Ismael Lo West African folk; different genre."
+   },
+   {
+    "i": 18,
+    "fits": false,
+    "reason": "[known] 2002 Afro-pop duet with Cesaria Evora; different genre."
+   },
+   {
+    "i": 19,
+    "fits": false,
+    "reason": "[facts] 2018 release, after 2015."
+   },
+   {
+    "i": 20,
+    "fits": false,
+    "reason": "[facts] 2015 release, not before 2015."
+   }
+  ]
+ }
+}

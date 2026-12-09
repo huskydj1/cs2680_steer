@@ -1,0 +1,1 @@
+Request is about artist repetition only; no web lookups were needed. Artists compared from packet facts against anchor (Justin Hurwitz), prior tracks (Joe Hisaishi) and earlier tracks per session. Joe Hisaishi collaborations (RPO/LSO) count as Hisaishi. Hans Zimmer repeats (credited on Kung Fu Panda track B3). Tracks compared: all 60 across sessions A-D; 0 external searches.

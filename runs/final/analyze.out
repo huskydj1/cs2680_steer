@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "./experiment/analyze.py", line 118, in <module>
+    main(sys.argv[1], args, only=opts["sides"].split(",") if "sides" in opts else None)
+  File "./experiment/analyze.py", line 97, in main
+    out[f"effort_{s}"] = {"taps_mean": round(statistics.mean(r["taps"] for r in rs), 2),
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.11/statistics.py", line 432, in mean
+    raise StatisticsError('mean requires at least one data point')
+statistics.StatisticsError: mean requires at least one data point
