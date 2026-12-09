@@ -59,7 +59,7 @@
 | Arm | Taps per session | Messages per session | Model cost per listening hour |
 |---|---|---|---|
 | Steer (Qwen + harness) | 6.5 | 3.4 | $0.037 (Qwen at OpenRouter price) |
-| Opus, filter only | 11.6 | 5.9 | $0.51 (billed) |
+| Opus, filter only | 11.6 | 5.9 | $0.51 (API price reported by Claude Code) |
 | YouTube Music controls | 29.9 | 0.0 | none |
 
 Steer latency: message median 8.3s; review median 4.5s; hand-off median 17.5s (10 hand-offs). Track changes with no model call (request expired): 91 of 280.

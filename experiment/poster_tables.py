@@ -97,7 +97,7 @@ def main(dirs, drop=()):
     stk = [g for r in rows for g in r["steer"]["agent"]]
     s_cost = sum(g["tokens"]["prompt"] * QWEN_IN + g["tokens"]["completion"] * QWEN_OUT for g in stk) / hours
     o_cost = sum((g.get("cost_usd") or 0) for r in rows for g in r["opus"]["agent"]) / hours
-    for a, cost in (("steer", f"${s_cost:.3f} (Qwen at OpenRouter price)"), ("opus", f"${o_cost:.2f} (billed)"), ("native", "none")):
+    for a, cost in (("steer", f"${s_cost:.3f} (Qwen at OpenRouter price)"), ("opus", f"${o_cost:.2f} (API price reported by Claude Code)"), ("native", "none")):
         print(f"| {NAMES[a]} | {statistics.mean(r[a]['taps'] for r in rows):.1f} | {statistics.mean(r[a]['messages'] for r in rows):.1f} | {cost} |")
     msgs = [g["seconds"] for r in rows for g in r["steer"]["agent"] if g["kind"] == "message"]
     rev = [g["seconds"] for r in rows for g in r["steer"]["agent"] if g["kind"] == "review"]

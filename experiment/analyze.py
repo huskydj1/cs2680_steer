@@ -37,9 +37,9 @@ def agent_stats(rs):
     for a in msg + rev:
         for c in a["tool_calls"]:
             tools[c["tool"]] = tools.get(c["tool"], 0) + 1
-    billed = [a.get("cost_usd") for a in msg + rev if a.get("cost_usd") is not None]
+    reported = [a.get("cost_usd") for a in msg + rev if a.get("cost_usd") is not None]
     cost = {"tokens_per_listening_hour": round((tin + tout) / hours),
-            "usd_per_listening_hour_billed": round(sum(billed) / hours, 4) if billed else None,
+            "usd_per_listening_hour_reported": round(sum(reported) / hours, 4) if reported else None,
             "usd_per_listening_hour_at_openrouter_price": round((tin * QWEN_IN + tout * QWEN_OUT) / hours, 4),
             "agent_steps_per_turn_mean": round(statistics.mean(a["steps"] for a in msg + rev), 2),
             "tool_calls_per_run": {k: round(v / len(rs), 1) for k, v in sorted(tools.items(), key=lambda x: -x[1])}}

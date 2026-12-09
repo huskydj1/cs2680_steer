@@ -120,7 +120,7 @@
  },
  "cost_steer_v32": {
   "tokens_per_listening_hour": 290489,
-  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_reported": null,
   "usd_per_listening_hour_at_openrouter_price": 0.0373,
   "agent_steps_per_turn_mean": 2.71,
   "tool_calls_per_run": {
@@ -148,7 +148,7 @@
  },
  "cost_frontier": {
   "tokens_per_listening_hour": 32983,
-  "usd_per_listening_hour_billed": 0.2888,
+  "usd_per_listening_hour_reported": 0.2888,
   "usd_per_listening_hour_at_openrouter_price": 0.0068,
   "agent_steps_per_turn_mean": 1,
   "tool_calls_per_run": {
@@ -165,7 +165,7 @@
  },
  "cost_steer_v33": {
   "tokens_per_listening_hour": 210139,
-  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_reported": null,
   "usd_per_listening_hour_at_openrouter_price": 0.0263,
   "agent_steps_per_turn_mean": 1.6,
   "tool_calls_per_run": {

@@ -17,7 +17,7 @@ request filled in from the track playing at track 3. The 15 tracks after the req
 |---|---|---|---|
 | Plain radio (no feedback) | 0.17 (0.07–0.29) | none | none |
 | YouTube Music controls (like / dislike / switch) | 0.23 (0.11–0.36) | 21.9 taps | none |
-| Frontier, minimal (Opus, filter only) | 0.31 (0.15–0.48) | 7.7 taps + 4.4 messages | $0.29 (billed) |
+| Frontier, minimal (Opus, filter only) | 0.31 (0.15–0.48) | 7.7 taps + 4.4 messages | $0.29 (API price reported by Claude Code) |
 | **Steer** | **0.51 (0.34–0.67)** | 4.7 taps + 2.8 messages | $0.04 (Qwen at OpenRouter price) |
 
 Paired differences (bootstrap 95% CI):

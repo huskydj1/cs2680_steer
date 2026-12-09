@@ -70,7 +70,8 @@ The full tables are in [`results/poster_tables.md`](results/poster_tables.md).
 | Figures | matplotlib 3.8.4 |
 
 Cost for Steer is Qwen's token count priced at OpenRouter's rate for `qwen/qwen3.6-35b-a3b` ($0.113 per million input
-tokens, $0.85 per million output tokens, 2026-12-06), since the course GPU has no bill. Opus cost is what the CLI billed.
+tokens, $0.85 per million output tokens, 2026-12-06), since the course GPU has no bill. Opus cost is the API price that
+the Claude Code CLI reports for each call; it ran under a university license, so nothing was actually billed.
 "Per listening hour" assumes 3.5-minute songs.
 
 ## Install

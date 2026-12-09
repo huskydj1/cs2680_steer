@@ -85,7 +85,7 @@
  },
  "cost_steer_v32": {
   "tokens_per_listening_hour": 229817,
-  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_reported": null,
   "usd_per_listening_hour_at_openrouter_price": 0.0295,
   "agent_steps_per_turn_mean": 2.31,
   "tool_calls_per_run": {
@@ -113,7 +113,7 @@
  },
  "cost_steer_v33": {
   "tokens_per_listening_hour": 211074,
-  "usd_per_listening_hour_billed": null,
+  "usd_per_listening_hour_reported": null,
   "usd_per_listening_hour_at_openrouter_price": 0.0266,
   "agent_steps_per_turn_mean": 1.73,
   "tool_calls_per_run": {
